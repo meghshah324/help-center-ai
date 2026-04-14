@@ -1,0 +1,5275 @@
+{
+  "generated_at": "21 March 2026",
+  "total_tickets": 100,
+  "tickets": [
+    {
+      "ticket_id": "TKT-20260321-1774098741328",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to update my profile picture but I'm not sure how to do it."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! You can update it from your profile settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Where exactly do I go?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to Settings > Account > Profile."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I'm there. I see my initials."
+        },
+        {
+          "role": "Support",
+          "message": "Great. Hover your mouse over the avatar image."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I see a small pencil icon now."
+        },
+        {
+          "role": "Support",
+          "message": "Yes, click that icon."
+        },
+        {
+          "role": "Customer",
+          "message": "Clicked it."
+        },
+        {
+          "role": "Support",
+          "message": "A pop-up folder should appear so you can select your image."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, I can select a file now."
+        },
+        {
+          "role": "Customer",
+          "message": "Uploaded! It worked."
+        },
+        {
+          "role": "Support",
+          "message": "Perfect! Your profile picture is now updated."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098747349",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I already have a profile picture but I want to change it."
+        },
+        {
+          "role": "Support",
+          "message": "Sure! You can replace it from your profile settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Do I need to remove the current one first?"
+        },
+        {
+          "role": "Support",
+          "message": "No, you can directly replace it."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, where do I go?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to Settings > Account > Profile and hover over your avatar."
+        },
+        {
+          "role": "Customer",
+          "message": "I see the pencil icon."
+        },
+        {
+          "role": "Support",
+          "message": "Click it to upload a new image."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, selecting a new photo."
+        },
+        {
+          "role": "Customer",
+          "message": "Done. It updated instantly."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Your new picture has replaced the old one."
+        },
+        {
+          "role": "Customer",
+          "message": "Nice, that was easy."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098752575",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to change my email address."
+        },
+        {
+          "role": "Support",
+          "message": "You can do that from your profile settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Can you guide me step by step?"
+        },
+        {
+          "role": "Support",
+          "message": "Sure. Go to Settings > Account > Profile."
+        },
+        {
+          "role": "Customer",
+          "message": "I'm there."
+        },
+        {
+          "role": "Support",
+          "message": "Hover over your email address and click the pencil icon."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it."
+        },
+        {
+          "role": "Support",
+          "message": "Enter your new email in the pop-up box."
+        },
+        {
+          "role": "Customer",
+          "message": "Done."
+        },
+        {
+          "role": "Support",
+          "message": "You will receive confirmation emails on both old and new addresses."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, I see them."
+        },
+        {
+          "role": "Customer",
+          "message": "Confirmed both."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Your email should now be updated."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, it worked perfectly."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098759639",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "I want to change my email in one workspace only."
+        },
+        {
+          "role": "Support",
+          "message": "Email addresses are tied to your user account across all workspaces."
+        },
+        {
+          "role": "Customer",
+          "message": "So it changes everywhere?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, updating your email updates it across all workspaces."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn’t know that."
+        },
+        {
+          "role": "Support",
+          "message": "If you want a different email for one workspace, you can invite a new user."
+        },
+        {
+          "role": "Customer",
+          "message": "Then remove the old one?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can leave the workspace from the old account."
+        },
+        {
+          "role": "Customer",
+          "message": "That makes sense."
+        },
+        {
+          "role": "Customer",
+          "message": "I'll try that approach."
+        },
+        {
+          "role": "Support",
+          "message": "Let us know if you need help with the invite process."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do, thanks!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098765582",
+      "date": "15 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to leave a workspace I no longer use."
+        },
+        {
+          "role": "Support",
+          "message": "You can do that from your profile settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Where exactly is the option?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to Settings > Profile."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I'm there."
+        },
+        {
+          "role": "Support",
+          "message": "Look for the 'Leave workspace' option."
+        },
+        {
+          "role": "Customer",
+          "message": "Found it."
+        },
+        {
+          "role": "Support",
+          "message": "Click it to leave the workspace."
+        },
+        {
+          "role": "Customer",
+          "message": "Will I lose access immediately?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you will no longer have access once you leave."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, I clicked it."
+        },
+        {
+          "role": "Customer",
+          "message": "I'm out of the workspace now."
+        },
+        {
+          "role": "Support",
+          "message": "Done! Let us know if you need access again."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098826424",
+      "date": "23 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to add some detailed notes to an issue. Is there a way to do that?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can create a document inside the issue."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh nice. Where do I find that option?"
+        },
+        {
+          "role": "Support",
+          "message": "Open the issue and click on the three-dot menu."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I see the menu."
+        },
+        {
+          "role": "Support",
+          "message": "Select 'Add Document' from there."
+        },
+        {
+          "role": "Customer",
+          "message": "Done. It created a new section."
+        },
+        {
+          "role": "Support",
+          "message": "Yes, it will appear in the Resources section of the issue."
+        },
+        {
+          "role": "Customer",
+          "message": "Can I write formatted text there?"
+        },
+        {
+          "role": "Support",
+          "message": "Absolutely. You can add text, headers, code snippets, and more."
+        },
+        {
+          "role": "Customer",
+          "message": "Great, I’ve added my notes."
+        },
+        {
+          "role": "Support",
+          "message": "Perfect! Your document is now attached to the issue."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098832471",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, creating documents every time is repetitive. Can I use templates?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can create document templates."
+        },
+        {
+          "role": "Customer",
+          "message": "Where do I set them up?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to workspace or team template settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I’m there."
+        },
+        {
+          "role": "Support",
+          "message": "Create a new template and then click save."
+        },
+        {
+          "role": "Customer",
+          "message": "Saved it."
+        },
+        {
+          "role": "Support",
+          "message": "Now when creating a document, you can select that template."
+        },
+        {
+          "role": "Customer",
+          "message": "Nice, I see it as an option."
+        },
+        {
+          "role": "Customer",
+          "message": "This will save a lot of time."
+        },
+        {
+          "role": "Support",
+          "message": "Exactly, it helps standardize content as well."
+        },
+        {
+          "role": "Customer",
+          "message": "Perfect, thanks!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098838456",
+      "date": "07 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to get notified when a document changes."
+        },
+        {
+          "role": "Support",
+          "message": "You can subscribe to the document notifications."
+        },
+        {
+          "role": "Customer",
+          "message": "How do I do that?"
+        },
+        {
+          "role": "Support",
+          "message": "Open the document and click the bell icon in the top right."
+        },
+        {
+          "role": "Customer",
+          "message": "I see the bell icon."
+        },
+        {
+          "role": "Support",
+          "message": "Click it and select yourself or other team members."
+        },
+        {
+          "role": "Customer",
+          "message": "Done."
+        },
+        {
+          "role": "Support",
+          "message": "You will now receive notifications for changes, comments, and replies."
+        },
+        {
+          "role": "Customer",
+          "message": "Will I get notified for my own changes?"
+        },
+        {
+          "role": "Support",
+          "message": "No, you won’t receive notifications for actions you take."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it."
+        },
+        {
+          "role": "Customer",
+          "message": "This is exactly what I needed."
+        },
+        {
+          "role": "Support",
+          "message": "Glad to help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098843913",
+      "date": "27 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to comment on a specific line in a document."
+        },
+        {
+          "role": "Support",
+          "message": "You can add an inline comment easily."
+        },
+        {
+          "role": "Customer",
+          "message": "How do I do that?"
+        },
+        {
+          "role": "Support",
+          "message": "Select the text and click the comment button."
+        },
+        {
+          "role": "Customer",
+          "message": "I see the option."
+        },
+        {
+          "role": "Support",
+          "message": "Alternatively, you can use the shortcut Cmd + Opt + M."
+        },
+        {
+          "role": "Customer",
+          "message": "Nice shortcut."
+        },
+        {
+          "role": "Customer",
+          "message": "I added a comment."
+        },
+        {
+          "role": "Support",
+          "message": "Great. You can also reply or resolve comments."
+        },
+        {
+          "role": "Customer",
+          "message": "Where can I see all comments?"
+        },
+        {
+          "role": "Support",
+          "message": "Click the chat bubble icon in the top right."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. I can see the history."
+        },
+        {
+          "role": "Support",
+          "message": "Perfect!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098849547",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I made some changes to a document and want to undo them."
+        },
+        {
+          "role": "Support",
+          "message": "You can revert the document to a previous version."
+        },
+        {
+          "role": "Customer",
+          "message": "Where is that option?"
+        },
+        {
+          "role": "Support",
+          "message": "Click the three-dot menu at the top of the document."
+        },
+        {
+          "role": "Customer",
+          "message": "I see the menu."
+        },
+        {
+          "role": "Support",
+          "message": "Select 'Revert document content'."
+        },
+        {
+          "role": "Customer",
+          "message": "Done."
+        },
+        {
+          "role": "Support",
+          "message": "That will restore a previous version of the document."
+        },
+        {
+          "role": "Customer",
+          "message": "It worked. My old content is back."
+        },
+        {
+          "role": "Support",
+          "message": "Great!"
+        },
+        {
+          "role": "Customer",
+          "message": "Good to know there’s version control."
+        },
+        {
+          "role": "Support",
+          "message": "Yes, it helps avoid accidental loss of content."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098907241",
+      "date": "15 March 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, how do I make text bold in the issue description?"
+        },
+        {
+          "role": "Support",
+          "message": "You can make text bold using Markdown or a shortcut."
+        },
+        {
+          "role": "Customer",
+          "message": "What’s the easiest way?"
+        },
+        {
+          "role": "Support",
+          "message": "Select the text and press Ctrl or Cmd + B."
+        },
+        {
+          "role": "Customer",
+          "message": "That worked."
+        },
+        {
+          "role": "Customer",
+          "message": "What about italic text?"
+        },
+        {
+          "role": "Support",
+          "message": "Use Ctrl or Cmd + I for italics."
+        },
+        {
+          "role": "Customer",
+          "message": "Nice."
+        },
+        {
+          "role": "Support",
+          "message": "You can also use Markdown like **text** for bold and _text_ for italics."
+        },
+        {
+          "role": "Customer",
+          "message": "Good to know both options."
+        },
+        {
+          "role": "Customer",
+          "message": "Formatting looks correct now."
+        },
+        {
+          "role": "Support",
+          "message": "Great! You're all set."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098913852",
+      "date": "22 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to create a bullet list in my issue."
+        },
+        {
+          "role": "Support",
+          "message": "You can create a bulleted list using simple shortcuts."
+        },
+        {
+          "role": "Customer",
+          "message": "What should I type?"
+        },
+        {
+          "role": "Support",
+          "message": "Type *, -, or + followed by space."
+        },
+        {
+          "role": "Customer",
+          "message": "Let me try."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, it created bullet points."
+        },
+        {
+          "role": "Support",
+          "message": "You can also use Ctrl or Cmd + Shift + 8."
+        },
+        {
+          "role": "Customer",
+          "message": "Nice shortcut."
+        },
+        {
+          "role": "Customer",
+          "message": "How about numbered lists?"
+        },
+        {
+          "role": "Support",
+          "message": "Use 1. followed by space or Ctrl/Cmd + Shift + 9."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it working."
+        },
+        {
+          "role": "Support",
+          "message": "Perfect!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098920511",
+      "date": "18 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to add a code snippet in my issue."
+        },
+        {
+          "role": "Support",
+          "message": "You can insert a code block easily."
+        },
+        {
+          "role": "Customer",
+          "message": "How do I do that?"
+        },
+        {
+          "role": "Support",
+          "message": "Type /code or use Ctrl or Cmd + Shift + backslash."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I used the shortcut."
+        },
+        {
+          "role": "Customer",
+          "message": "I see a code block now."
+        },
+        {
+          "role": "Support",
+          "message": "You can paste your code inside that block."
+        },
+        {
+          "role": "Customer",
+          "message": "Done."
+        },
+        {
+          "role": "Customer",
+          "message": "Looks properly formatted."
+        },
+        {
+          "role": "Support",
+          "message": "Great! That’s the correct way to add code."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks, this helps a lot."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098927883",
+      "date": "05 March 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I want to mention a teammate in an issue."
+        },
+        {
+          "role": "Support",
+          "message": "You can use @ to mention users."
+        },
+        {
+          "role": "Customer",
+          "message": "So I just type @ and their name?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, then select the user from the list."
+        },
+        {
+          "role": "Customer",
+          "message": "Done."
+        },
+        {
+          "role": "Support",
+          "message": "They will receive a notification and get subscribed."
+        },
+        {
+          "role": "Customer",
+          "message": "Nice."
+        },
+        {
+          "role": "Customer",
+          "message": "Can I also link another issue?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can paste the issue ID directly."
+        },
+        {
+          "role": "Customer",
+          "message": "It turned into a link."
+        },
+        {
+          "role": "Support",
+          "message": "Yes, and it will also appear as a related issue."
+        },
+        {
+          "role": "Customer",
+          "message": "Perfect, that’s what I needed."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098934336",
+      "date": "15 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I pasted a YouTube link but it turned into something else."
+        },
+        {
+          "role": "Support",
+          "message": "Yes, links from supported apps are automatically embedded."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, that’s expected behavior?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, tools like YouTube or Loom get embedded previews."
+        },
+        {
+          "role": "Customer",
+          "message": "Can I keep it as a simple link instead?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, press escape or click 'Keep as link'."
+        },
+        {
+          "role": "Customer",
+          "message": "That worked."
+        },
+        {
+          "role": "Customer",
+          "message": "How do I attach files?"
+        },
+        {
+          "role": "Support",
+          "message": "Use /file or press Cmd + Shift + U."
+        },
+        {
+          "role": "Customer",
+          "message": "Uploaded successfully."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Your file is now attached."
+        },
+        {
+          "role": "Customer",
+          "message": "Everything is working perfectly now."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098982167",
+      "date": "25 February 2025",
+     "conversation": [
+    {"role": "Customer", "message": "Hi, I want to make my team private."},
+    {"role": "Support", "message": "You can make a team private from team settings."},
+    {"role": "Customer", "message": "Where exactly do I go?"},
+    {"role": "Support", "message": "Go to Settings > Your teams and select your team."},
+    {"role": "Customer", "message": "Okay, I’m on the team page."},
+    {"role": "Support", "message": "Scroll down to the Danger Zone section."},
+    {"role": "Customer", "message": "I see it."},
+    {"role": "Support", "message": "You’ll find the option to make the team private there."},
+    {"role": "Customer", "message": "Done."},
+    {"role": "Customer", "message": "So now others can’t join freely?"},
+    {"role": "Support", "message": "Correct, private teams require an invitation from the team owner."},
+    {"role": "Customer", "message": "Perfect, that’s what I wanted."}
+  ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098986556",
+      "date": "17 February 2025",
+    "conversation": [
+    {"role": "Customer", "message": "Hi, how do I leave a team I joined earlier?"},
+    {"role": "Support", "message": "You can leave a team directly from the sidebar."},
+    {"role": "Customer", "message": "Can you guide me?"},
+    {"role": "Support", "message": "Hover over the team name in the sidebar."},
+    {"role": "Customer", "message": "Okay."},
+    {"role": "Support", "message": "Click the three dots menu next to it."},
+    {"role": "Customer", "message": "I see options."},
+    {"role": "Support", "message": "Select 'Leave team'."},
+    {"role": "Customer", "message": "Done."},
+    {"role": "Customer", "message": "What if I want to join again later?"},
+    {"role": "Support", "message": "You can join again the same way if the team is not private."},
+    {"role": "Customer", "message": "Got it, thanks!"}
+  ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098990895",
+      "date": "17 January 2026",
+       "conversation": [
+    {"role": "Customer", "message": "Hi, I want to stop using a team but keep its history."},
+    {"role": "Support", "message": "You can retire the team instead of deleting it."},
+    {"role": "Customer", "message": "How do I do that?"},
+    {"role": "Support", "message": "Open Team settings for that team."},
+    {"role": "Customer", "message": "Okay."},
+    {"role": "Support", "message": "Click 'Retire team'."},
+    {"role": "Customer", "message": "It’s asking me to handle active issues."},
+    {"role": "Support", "message": "Yes, you need to choose what to do with active and backlog issues."},
+    {"role": "Customer", "message": "Done."},
+    {"role": "Support", "message": "Now confirm the retirement."},
+    {"role": "Customer", "message": "Confirmed."},
+    {"role": "Customer", "message": "What happens now?"},
+    {"role": "Support", "message": "The team becomes read-only and is removed from your sidebar."},
+    {"role": "Customer", "message": "Perfect, that’s exactly what I needed."}
+  ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098997307",
+      "date": "09 February 2025",
+    "conversation": [
+    {"role": "Customer", "message": "Hi, I want to delete a team permanently."},
+    {"role": "Support", "message": "Deleting a team will also delete all its issues."},
+    {"role": "Customer", "message": "Is that reversible?"},
+    {"role": "Support", "message": "You’ll have a 30-day grace period to restore it."},
+    {"role": "Customer", "message": "Where can I restore it from?"},
+    {"role": "Support", "message": "Go to Settings > Teams and open 'Recently deleted teams'."},
+    {"role": "Customer", "message": "Okay."},
+    {"role": "Support", "message": "You can restore the team from its menu there."},
+    {"role": "Customer", "message": "After 30 days, can I recover it?"},
+    {"role": "Support", "message": "No, after that it is permanently deleted."},
+    {"role": "Customer", "message": "Got it."},
+    {"role": "Customer", "message": "I’ll proceed carefully."},
+    {"role": "Support", "message": "Good decision."}
+  ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099004484",
+      "date": "13 February 2025",
+       "conversation": [
+    {"role": "Customer", "message": "Hi, I retired a team earlier and want it back."},
+    {"role": "Support", "message": "You can restore a retired team anytime."},
+    {"role": "Customer", "message": "Where do I find it?"},
+    {"role": "Support", "message": "Go to team settings and locate the retired team."},
+    {"role": "Customer", "message": "Found it."},
+    {"role": "Support", "message": "Click 'Restore team'."},
+    {"role": "Customer", "message": "Done."},
+    {"role": "Customer", "message": "It’s active again."},
+    {"role": "Support", "message": "Great!"},
+    {"role": "Customer", "message": "What about deleted teams?"},
+    {"role": "Support", "message": "They can also be restored within the 30-day grace period."},
+    {"role": "Customer", "message": "Understood."},
+    {"role": "Support", "message": "Glad it worked!"}
+  ]
+
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099332700",
+      "date": "09 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I think I'm having trouble with Linear integrations. Can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Of course, I'd be happy to help. Could you please tell me a bit more about the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, we're using Salesforce and I can't seem to link cases to issues anymore. It was working fine before."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Have there been any recent changes or updates on your Salesforce account?"
+        },
+        {
+          "role": "Customer",
+          "message": "Not that I'm aware of. It just started acting up suddenly."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, let's try a few things. First, could you check if the integration settings in Linear still list Salesforce correctly?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yep, just checked. It's listed there."
+        },
+        {
+          "role": "Support",
+          "message": "Great, next step is to make sure API access is still authorized in both Linear and Salesforce."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me check that... Hmm, looks like there was an issue with the authorization. I've fixed it."
+        },
+        {
+          "role": "Support",
+          "message": "Perfect! Try linking a case now and see if it works."
+        },
+        {
+          "role": "Customer",
+          "message": "It's working again, thank you so much for the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099337688",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm finding it impossible to use the API for creating requests. It's just not working!"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Sorry to hear that. Can you tell me more about the issue you're facing with the API?"
+        },
+        {
+          "role": "Customer",
+          "message": "Ya sure, every time I try to create a request using GraphQL, I get an error message."
+        },
+        {
+          "role": "Support",
+          "message": "Understood. Can you share the exact error message you're receiving?"
+        },
+        {
+          "role": "Customer",
+          "message": "It says something like 'Mutation failed. No permissions to access this resource.' It's so frustrating!"
+        },
+        {
+          "role": "Support",
+          "message": "It seems like there might be a permission issue. Are you logged in with an account that has the necessary API permissions?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think so. I'm using my admin account, shouldn't that have all permissions?"
+        },
+        {
+          "role": "Support",
+          "message": "Normally, yes. Can you double-check your API settings and make sure the correct permissions are granted for creating requests?"
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, let me check quickly."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I just checked and it seems my API key wasn't updated. Maybe that's the problem?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, that could definitely cause issues. Try updating your API key and see if it resolves the error."
+        },
+        {
+          "role": "Customer",
+          "message": "Updated the API key. Let me attempt to make a request again."
+        },
+        {
+          "role": "Customer",
+          "message": "Yay, it worked this time! No more error message."
+        },
+        {
+          "role": "Support",
+          "message": "Great to hear that! Is there anything else I can assist you with?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, that's all. Thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099343830",
+      "date": "10 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey! I am trying to add a customer request manually but it's not working. Can you help me?"
+        },
+        {
+          "role": "Support",
+          "message": "Sure, Priya! Could you tell me what exactly happens when you try to add the request?"
+        },
+        {
+          "role": "Customer",
+          "message": "When I click the '+' icon under the issue, nothing shows up. Am I missing something? "
+        },
+        {
+          "role": "Support",
+          "message": "It seems like a UI issue. Have you tried refreshing the page or clearing your browser cache?"
+        },
+        {
+          "role": "Customer",
+          "message": "I just refreshed and it's working now! Thanks a lot for your help."
+        },
+        {
+          "role": "Support",
+          "message": "Great to hear that! Let us know if you need anything else. Have a good day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099347416",
+      "date": "10 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I was trying to add a customer request manually using the `+` icon, but couldn't find it."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Let's see if we can solve this. Can you confirm if you're viewing the issue details page?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, I'm on that page. Maybe I'm missing something?"
+        },
+        {
+          "role": "Support",
+          "message": "No problem, it happens. Can you check if you're logged in with an account that has the necessary permissions?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I'm not sure about the permissions. How do I check that?"
+        },
+        {
+          "role": "Support",
+          "message": "You can check your account permissions in settings. Make sure you have the right access level to add requests."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me check my settings quickly."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, my permissions look fine. Could it be something else?"
+        },
+        {
+          "role": "Support",
+          "message": "If permissions are good, let’s verify if you're on a supported plan that allows this feature. Are you using the Free, Business, or Enterprise plan?"
+        },
+        {
+          "role": "Customer",
+          "message": "We're on the Business plan."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Business plan supports this feature. Could be cache issue. Can you try clearing your browser cache?"
+        },
+        {
+          "role": "Customer",
+          "message": "Clearing cache done. But still no `+` icon. So strange!"
+        },
+        {
+          "role": "Support",
+          "message": "Alright, as a last step, could you try using the shortcut `Ctrl` `Alt` `R` and see if it works?"
+        },
+        {
+          "role": "Customer",
+          "message": "Tried it and voila, it's there now! I can finally add requests manually. Thank you so much!"
+        },
+        {
+          "role": "Support",
+          "message": "Glad to hear that! If you need help again, just reach out. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099353458",
+      "date": "27 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi there, having some trouble with Linear integrations, can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Sure, I'd be happy to help. Can you tell me more about the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, so I was trying to link a request from Slack to a Linear issue, but it's not showing up."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Have you already linked your Slack channel with Linear?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think so, but I'm not sure if it's done correctly."
+        },
+        {
+          "role": "Support",
+          "message": "Let's double-check that. Could you go to your Slack integration settings and confirm if the channels are properly linked?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, give me a sec."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, looks like they are linked, but there's no option to associate the requests automatically."
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, that's strange. Have you enabled the option to associate requests within the settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "I might've missed that. Where can I find this setting?"
+        },
+        {
+          "role": "Support",
+          "message": "In Linear, navigate to your Slack integration settings. You should see an option for automatic association of requests. Make sure that's enabled."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh! It's off. Let me turn it on."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Once enabled, try linking a request again and see if it appears."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, done! I'll check it now."
+        },
+        {
+          "role": "Customer",
+          "message": "Yay! It works now. Thanks a bunch!"
+        },
+        {
+          "role": "Support",
+          "message": "No problem! Happy to help. Anything else you need?"
+        },
+        {
+          "role": "Customer",
+          "message": "All good for now. Bye!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099407784",
+      "date": "19 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble editing the description of an issue in our workspace."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Could you provide a bit more detail about what's happening when you try to edit the description?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, when I click on the description to edit, nothing seems to change or update."
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, have you tried using the command menu with 'Cmd K' to check the issue content history?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't try that. But why would that help?"
+        },
+        {
+          "role": "Support",
+          "message": "It might show if there are any previous changes affecting it. Also, ensure you're connected and logged in properly."
+        },
+        {
+          "role": "Customer",
+          "message": "I am definitely logged in correctly. Let me try the command menu..."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I found the issue history but not sure what to look for."
+        },
+        {
+          "role": "Support",
+          "message": "Check for any recent changes that might be causing a conflict. Also, try refreshing your page after checking."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, did that. Still not able to edit."
+        },
+        {
+          "role": "Support",
+          "message": "Let's try this—log out completely from your account and log back in, then attempt the edit again."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, logging out now..."
+        },
+        {
+          "role": "Customer",
+          "message": "Back in. Let me try to edit."
+        },
+        {
+          "role": "Customer",
+          "message": "It's working now! I can edit the description. Maybe it was just a glitch. Thanks a bunch!"
+        },
+        {
+          "role": "Support",
+          "message": "Great to hear! Sometimes a simple relog can fix these issues. Anything else I can assist you with?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, that's all for now. Thanks again!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099413772",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, mujhe thoda sa help chahiye."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! How can I assist you today?"
+        },
+        {
+          "role": "Customer",
+          "message": "Actually, I am trying to change the title of an issue, but it's not working. Confused how to proceed."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Can you tell if you are clicking directly on the title to edit?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan, clicked on it but kuch nahi ho raha."
+        },
+        {
+          "role": "Support",
+          "message": "Okay, just to confirm, are you a member of the workspace?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, I am a member. But abhi bhi issue edit nahi ho raha."
+        },
+        {
+          "role": "Support",
+          "message": "Let's try using the command menu. Press `Cmd` `K` and search for `Issue content history…`. Does that allow any changes?"
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me try... Oh, it opened a history dialog. Lemme check."
+        },
+        {
+          "role": "Support",
+          "message": "Great! You can now revert or make changes there."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it! Ho gaya change. Thanks a lot!"
+        },
+        {
+          "role": "Support",
+          "message": "Awesome! Anything else you need help with?"
+        },
+        {
+          "role": "Customer",
+          "message": "Bas, that's it for now! Appreciate the quick help."
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day ahead!"
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks, you too!"
+        },
+        {
+          "role": "Support",
+          "message": "😊"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099420836",
+      "date": "08 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with moving issues in my workspace 😕"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Sure, I can help with that. Can you tell me what exactly is happening when you try to move them?"
+        },
+        {
+          "role": "Customer",
+          "message": "So, I'm trying to move multiple issues to a different team... but some data seems to be missing after I move them."
+        },
+        {
+          "role": "Support",
+          "message": "Got it! Which data are you seeing missing? Projects, labels, or anything else?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, mainly the team labels and project assignments go missing. Not good! 😩"
+        },
+        {
+          "role": "Support",
+          "message": "I understand your frustration. When you move issues to a new team, their cycle and team labels are removed."
+        },
+        {
+          "role": "Support",
+          "message": "You'll need to create a new label with the same name in the new team and add it to the project manually."
+        },
+        {
+          "role": "Customer",
+          "message": "Ohh, didn't know that. What about the project assignments? Can I keep those linked somehow?"
+        },
+        {
+          "role": "Support",
+          "message": "Unfortunately, projects connections are removed too. Make sure to add the new team to the project before you move."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I see. But how do I move the issues in bulk? Doing it one by one is such a pain!"
+        },
+        {
+          "role": "Support",
+          "message": "For bulk moves, you can select issues manually or use filters to select multiple. Press `Cmd/Ctrl` `Shift` `M` to move them."
+        },
+        {
+          "role": "Customer",
+          "message": "Interesting! And what if I regret moving them? Is there a way to undo the move easily?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can use `Cmd/Ctrl` `Z` to undo a move. Remember, it won't restore removed data though."
+        },
+        {
+          "role": "Customer",
+          "message": "Phew, okay. I think I get it now. One last thing... do old URLs still work after the move?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, they do! Old URLs will redirect to new ones, and you can search using old issue IDs."
+        },
+        {
+          "role": "Customer",
+          "message": "Cool, that's a relief 😅 Thanks for all the help!"
+        },
+        {
+          "role": "Support",
+          "message": "Anytime! If you have more questions, feel free to ask. Have a great day!"
+        },
+        {
+          "role": "Customer",
+          "message": "Will do! Bye!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099427999",
+      "date": "18 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having a bit of trouble here."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! How can I help you today?"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried to move an issue to another team, but something weird happened."
+        },
+        {
+          "role": "Support",
+          "message": "Could you please tell me what exactly happened when you tried to move it?"
+        },
+        {
+          "role": "Customer",
+          "message": "I used the Cmd Shift M shortcut to move it, but the issue seems to have disappeared."
+        },
+        {
+          "role": "Support",
+          "message": "That's strange. Did you check the destination team's issue list? It might have a new ID and URL."
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm, I didn’t think of that. Let me check... Oh, it's there but with a different status."
+        },
+        {
+          "role": "Support",
+          "message": "Great, you found it! The status might change if the same status name isn't available in the new team."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, that makes sense. Is there a way to undo the move if needed?"
+        },
+        {
+          "role": "Support",
+          "message": "You can use Cmd Z to undo the move, but be aware it won't restore any data that was removed."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. I was worried I lost my work."
+        },
+        {
+          "role": "Support",
+          "message": "No worries! If you need to move multiple issues at once, you can select them manually or use filters."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks a lot! I'll be more careful next time."
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099435074",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I moved some issues to a different team yesterday and now some of them look different. Can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Could you please tell me more about how they look different? Are you referring to the status, labels, or something else?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm, I noticed their status has changed. Is that normal?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, it's normal. When issues are moved, their status may change if the same status name exists in the new team. Otherwise, they're assigned the first status in the same category."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh okay, got it. And what about the team labels? They seem missing."
+        },
+        {
+          "role": "Support",
+          "message": "Team labels don't carry over when moving issues. You'd need to recreate a label with the same name in the new team."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, I'll create new labels then. Thanks for the clarification!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Let me know if you need further assistance. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099535444",
+      "date": "22 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I need some help with setting priorities in Linear"
+        },
+        {
+          "role": "Support",
+          "message": "Sure! Could you tell me what's the exact issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "Ya, so I'm trying to set an issue to 'urgent', but it's not sending any notification"
+        },
+        {
+          "role": "Support",
+          "message": "I see. Have you enabled email notifications for Urgent priorities?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I'm not sure about that. How can I check?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to your account settings and check if email notifications for Urgent issues are turned on."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me check... Yes, it was off. I've turned it on now!"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Now, when you set an issue to Urgent, you should get a notification. Let me know if you need more help."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099539108",
+      "date": "27 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi there, I think there's a problem with the priority setting on Linear."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Can you tell me more about the issue you're facing with priority settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure. I tried setting a priority for an issue but it doesn't seem to appear."
+        },
+        {
+          "role": "Support",
+          "message": "Just to clarify, did you type 'P' from the issue view when setting the priority?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, I did that. But still, it's not showing up in the list with the right order."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Have you tried refreshing the page to see if the issue appears correctly afterwards?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, let me try that right now."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I've refreshed it. Still the same problem."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, let's try setting the priority once more. Can you select the issue, type 'P', and choose the priority again?"
+        },
+        {
+          "role": "Customer",
+          "message": "I just did that. Now it seems to be working, I can see the priority sorted correctly."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Sometimes it just needs a refresh or a retry. Anything else I can help with?"
+        },
+        {
+          "role": "Customer",
+          "message": "All good now. Thanks for the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099544739",
+      "date": "23 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I’m having some trouble with Linear priorities"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Sorry to hear that. Could you tell me more about what's going wrong?"
+        },
+        {
+          "role": "Customer",
+          "message": "I set some issues to high priority, but they're not showing up as expected"
+        },
+        {
+          "role": "Support",
+          "message": "Just to clarify, by 'not showing up,' do you mean they're not appearing in the order you want?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes exactly! I thought setting them to high would automatically make them top of the list"
+        },
+        {
+          "role": "Support",
+          "message": "Got it. Have you tried using the drag & drop feature to adjust the order manually?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, I wasn't aware of that. How do I do it?"
+        },
+        {
+          "role": "Support",
+          "message": "You can drag and drop the issues or projects in the priority-ordered view. This will save the order globally."
+        },
+        {
+          "role": "Customer",
+          "message": "Ahh, I see. Let me try that"
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I moved them, but they’re not saving in that order"
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, that’s odd. It should save automatically. Are you seeing any errors or messages when you try to save?"
+        },
+        {
+          "role": "Customer",
+          "message": "No errors, it just resets"
+        },
+        {
+          "role": "Support",
+          "message": "Could be a syncing issue. Can you try refreshing the page or clearing your cache?"
+        },
+        {
+          "role": "Customer",
+          "message": "Refreshing worked! It’s saving now. Thanks a lot for the help."
+        },
+        {
+          "role": "Support",
+          "message": "Great to hear! Let us know if you face any more issues."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. Thanks again!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099550906",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I'm having a problem with prioritizing issues in Linear."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Could you please tell me more about the problem you're experiencing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried to set an issue as urgent, but it’s not behaving as expected. No one got a notification."
+        },
+        {
+          "role": "Support",
+          "message": "Oh, sorry to hear that. Did you check if email notifications are enabled for the assignee?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, actually I didn’t check that. How do I enable the notifications?"
+        },
+        {
+          "role": "Support",
+          "message": "You can enable notifications through the account settings. Make sure the assignee has this setting turned on."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I will ask them to do that. Also, how do I know if the issue priority got set right?"
+        },
+        {
+          "role": "Support",
+          "message": "In the issue view, you can type 'P' to see or change the priority. It should show as urgent if set correctly."
+        },
+        {
+          "role": "Customer",
+          "message": "I did that, but it's still not sending notifications. Any other reason this might be happening?"
+        },
+        {
+          "role": "Support",
+          "message": "Let's make sure it's not a global issue. Could you try setting another issue to urgent and see if it happens again?"
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, I'll try with a different issue and let you know."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Let me know how it goes."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, tried it with another one, but still no notification."
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, that’s odd. Have you refreshed the page after making the changes?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, I didn’t refresh. I'll do that now."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes! That worked after refreshing. Thank you for your help!"
+        },
+        {
+          "role": "Support",
+          "message": "Glad to hear that! If you need any more help, feel free to reach out."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, thanks again. Have a good day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099559691",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, can you help me with something on Linear?"
+        },
+        {
+          "role": "Support",
+          "message": "Sure, what's the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I'm having trouble setting priorities for my tasks."
+        },
+        {
+          "role": "Support",
+          "message": "Can you tell me what happens when you try to set a priority?"
+        },
+        {
+          "role": "Customer",
+          "message": "I hit `P` and select a priority, but it doesn't seem to save."
+        },
+        {
+          "role": "Support",
+          "message": "Have you tried refreshing the page after setting the priority?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, I haven't. Should I try that?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, please refresh and see if the priority updates correctly."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, one sec... Let me try that."
+        },
+        {
+          "role": "Customer",
+          "message": "It worked after I refreshed! The priority shows up now."
+        },
+        {
+          "role": "Support",
+          "message": "Great! If you ever face this again, refreshing is a quick fix."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks! I was also wondering how to reorder the issues by priority?"
+        },
+        {
+          "role": "Support",
+          "message": "You can drag and drop issues or projects in a priority-ordered view."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, got it. So, it's like a visual adjustment."
+        },
+        {
+          "role": "Support",
+          "message": "Exactly! And the changes you make there will be saved globally."
+        },
+        {
+          "role": "Customer",
+          "message": "That's really helpful. Appreciate your assistance!"
+        },
+        {
+          "role": "Support",
+          "message": "Anytime! Remember, items without a priority are sorted last by default."
+        },
+        {
+          "role": "Customer",
+          "message": "I'll keep that in mind. Thanks again!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099623223",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having a problem with SLAs in our workspace. They're not showing as expected."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Can you tell me a bit more about what's happening? Are you seeing any SLAs at all?"
+        },
+        {
+          "role": "Customer",
+          "message": "Well, I set up some rules but there's no fire icon like you mentioned in the docs."
+        },
+        {
+          "role": "Support",
+          "message": "Let's check your configuration. Did you enable SLAs in the Workspace settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I'm not sure about that. Where exactly is this setting?"
+        },
+        {
+          "role": "Support",
+          "message": "You can find it by going to Workspace > SLAs in the settings. Make sure it's toggled on."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, let me check. Hang on."
+        },
+        {
+          "role": "Customer",
+          "message": "Ok, yeah it was off. I turned it on. Will it work now?"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Now that it's on, create a new issue or adjust an existing one to match your SLA rules. The icon should appear."
+        },
+        {
+          "role": "Customer",
+          "message": "I see. And can I set different deadlines based on priority?"
+        },
+        {
+          "role": "Support",
+          "message": "Absolutely! You can use the workflow builder to set different SLAs for various priorities like Urgent or High."
+        },
+        {
+          "role": "Customer",
+          "message": "Cool, I'll try with an urgent priority issue."
+        },
+        {
+          "role": "Support",
+          "message": "Sounds good! Let me know if the fire icon appears now."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, it's there! Thanks so much for your help."
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Reach out anytime you need assistance."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099629881",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, my SLA fire icon is not showing any colors. Koi idea?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Let's figure this out. Have you enabled SLAs in the settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, I think so. But not sure about the details. Just checked and it's turned on."
+        },
+        {
+          "role": "Support",
+          "message": "Great. Can you check if any SLA rules are applied to your current issues?"
+        },
+        {
+          "role": "Customer",
+          "message": "Rules are there. But fire icon is still grey, no color changing as deadline approaches."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, let's check the issue priorities. Are they marked as Urgent or High?"
+        },
+        {
+          "role": "Customer",
+          "message": "Few are Urgent, some High, others Medium."
+        },
+        {
+          "role": "Support",
+          "message": "SLAs typically apply to Urgent and High priorities. Are those getting colors?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, none of them are changing colors at all."
+        },
+        {
+          "role": "Support",
+          "message": "Could you verify the SLA time intervals? They should be set correctly for Urgent and High priorities."
+        },
+        {
+          "role": "Customer",
+          "message": "Time intervals look fine. Urgent is 24-hour, High is 1 week."
+        },
+        {
+          "role": "Support",
+          "message": "Let's check the business day settings. Is it Monday to Friday or something else?"
+        },
+        {
+          "role": "Customer",
+          "message": "It's set Monday to Friday. That's fine too."
+        },
+        {
+          "role": "Support",
+          "message": "Strange. Can you filter the issues by SLA status to see if they're being tracked at all?"
+        },
+        {
+          "role": "Customer",
+          "message": "They're showing up under 'No SLA'. That's weird, right?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, that indicates they may not be applied correctly. Let's try resetting the SLA rules and reapplying them."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, re-applied the rules for Urgent and High priorities. Anything else?"
+        },
+        {
+          "role": "Support",
+          "message": "That should do it. Check if the fire icons change colors now as deadlines approach."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, now they're finally changing colors. Thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Glad it worked. Let us know if you need further assistance."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099638165",
+      "date": "05 March 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with the SLA settings 😕"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Could you tell me more about the issue you're facing with the SLA settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "I thought I set up a priority rule for urgent issues, but it's not marking them with SLAs."
+        },
+        {
+          "role": "Support",
+          "message": "Got it! When you set up the rule, did you enable SLAs in the Workspace settings first?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm, I'm not sure. How do I check that?"
+        },
+        {
+          "role": "Support",
+          "message": "No worries! Go to your settings under Workspace > SLAs. Make sure the SLAs are enabled there."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me check... Oh, I see! They were disabled. 🤦‍♂️"
+        },
+        {
+          "role": "Support",
+          "message": "Great, just enable them and the SLAs should apply to your urgent issues as per your rules."
+        },
+        {
+          "role": "Customer",
+          "message": "Did that! Now I see the fire icon next to my urgent issues. Thanks a lot for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Let us know if there's anything else we can assist with."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure thing, thanks!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099644307",
+      "date": "19 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I am trying to figure out why my SLAs aren't working as expected."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Could you please provide more details on the issue you're facing with the SLAs?"
+        },
+        {
+          "role": "Customer",
+          "message": "Actually, I set some rules but I think they're not being applied correctly."
+        },
+        {
+          "role": "Customer",
+          "message": "The deadlines don't seem to match what I configured."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Could you let me know the specific rules you've set? Like, what priorities and intervals?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, I set a 24-hour limit for Urgent but it’s not showing any deadlines."
+        },
+        {
+          "role": "Support",
+          "message": "Could you check if SLAs are enabled under Workspace settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, they are enabled. I double-checked."
+        },
+        {
+          "role": "Support",
+          "message": "Alright. Are the new rules showing as active in your workflow builder?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, they seem to be active there."
+        },
+        {
+          "role": "Support",
+          "message": "Next, can you confirm if all your issue priorities are aligned with the SLA rules?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think they are, but how can I be sure?"
+        },
+        {
+          "role": "Support",
+          "message": "Try reassigning the priority to see if the SLA icon appears. It should adjust if the rule is correctly applied."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me try that. Give me a moment."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes! The SLA icon is showing now. Thanks a lot!"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Seems like reassigning did the trick. Anything else I can assist you with?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, all good now. Thank you so much!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day ahead!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099651373",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, my SLA isn't working properly. Can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Sure, I can help with that. Can you tell me what's wrong with the SLA?"
+        },
+        {
+          "role": "Customer",
+          "message": "I set a rule for high priority issues, but it seems to not be applying."
+        },
+        {
+          "role": "Support",
+          "message": "Just to clarify, have you enabled SLAs in your Workspace settings under SLAs?"
+        },
+        {
+          "role": "Customer",
+          "message": "I'm pretty sure they are enabled."
+        },
+        {
+          "role": "Customer",
+          "message": "It's only the high priority rule that's causing problems."
+        },
+        {
+          "role": "Support",
+          "message": "Understood. Can you check if the workflow builder shows the rule correctly set for high priority?"
+        },
+        {
+          "role": "Customer",
+          "message": "The rule is there. It says high priority should have a 1-week SLA."
+        },
+        {
+          "role": "Support",
+          "message": "Can you try updating the rule, maybe change the time interval, save it, and then set it back to 1 week?"
+        },
+        {
+          "role": "Customer",
+          "message": "Let me try that... done! Anything else?"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Now, check if that issue with high priority is showing the SLA fire icon."
+        },
+        {
+          "role": "Customer",
+          "message": "Haan, it seems to be working now. Thank you!"
+        },
+        {
+          "role": "Support",
+          "message": "Fantastic! Glad it's resolved. If you have any more issues, feel free to reach out."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, will do. Thanks again!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099656903",
+      "date": "07 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I think there's something off with the SLA timings."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Can you please elaborate on the issue you're facing with the SLA timings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, I set a rule for urgent issues to have a 24-hour SLA, but it seems to be off by a day?"
+        },
+        {
+          "role": "Support",
+          "message": "Just to clarify, is the 24-hour deadline appearing incorrectly on the issues?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, exactly! It's showing like it's longer than 24 hours."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. Are you using business day SLAs, by any chance?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm, I'm not sure. I think it was set to default."
+        },
+        {
+          "role": "Support",
+          "message": "If it's set to default, then it's likely excluding weekends. It's from Monday to Friday. Could that be affecting the timing?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh wow, didn't realize that. So weekends don't count?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, exactly. If you want it to include weekends, you'll need to change the business days setting."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, understood. How do I change that setting?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to the settings under Workspace > SLAs. You can adjust the business days there."
+        },
+        {
+          "role": "Customer",
+          "message": "Great, I'll check that out now. Thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Let us know if you need further assistance."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. Thanks again!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099662970",
+      "date": "05 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I need help with my SLAs. Something seems off."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Could you tell me what's exactly happening with your SLAs?"
+        },
+        {
+          "role": "Customer",
+          "message": "So, I have this issue marked as urgent yet the SLA didn't trigger."
+        },
+        {
+          "role": "Support",
+          "message": "Alright. Have you checked if SLAs are enabled in your workspace settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, I checked, they are enabled."
+        },
+        {
+          "role": "Support",
+          "message": "Great. Could it be possible that the priority of the issue changed after it was created?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, the priority was set to urgent from the start."
+        },
+        {
+          "role": "Support",
+          "message": "Let's make sure there's a rule for urgent priority issues. Could you verify your SLA rules in the workflow builder?"
+        },
+        {
+          "role": "Customer",
+          "message": "I just checked the rules. There is indeed a rule for urgent priority with a 24-hour SLA."
+        },
+        {
+          "role": "Support",
+          "message": "Thanks for confirming. Could you check if the issue is filtered by SLA status? Sometimes filtering settings might omit certain SLAs."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, I see it's not showing under SLA filters."
+        },
+        {
+          "role": "Support",
+          "message": "In that case, could you try applying the SLA manually through the issue view? It might need a manual nudge."
+        },
+        {
+          "role": "Customer",
+          "message": "Manually applied it, and now the fire icon shows up. Looks like it's working."
+        },
+        {
+          "role": "Support",
+          "message": "Wonderful! Keep an eye on it. Do notify us if it acts up again."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, will do. Thank you for your help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day ahead. 😊"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099668770",
+      "date": "18 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, my SLAs aren't kicking in for some reason. What could be wrong?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Can you tell me if SLAs are enabled in your Workspace settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, they should be. But none of the issues are showing the fire icon."
+        },
+        {
+          "role": "Support",
+          "message": "Could you check if the workflow rules are set up properly for applying SLAs to new issues?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmmm, not sure about the rules. How do I check that?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to your Workspace > SLAs settings and look for the workflow builder. Make sure rules are defined for priorities like Urgent or High."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it! The rules were missing. I’ll set them up now. Thanks for the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099671995",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi team, I am having trouble with my SLAs again"
+        },
+        {
+          "role": "Support",
+          "message": "Hi, could you please explain the issue in detail?"
+        },
+        {
+          "role": "Customer",
+          "message": "So I have some issues that are not showing SLA fire icons at all"
+        },
+        {
+          "role": "Support",
+          "message": "Are these issues assigned a priority? SLAs don't apply to Medium, Low, or No Priority issues"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm, let me check... Oh, they are not assigned any priority"
+        },
+        {
+          "role": "Support",
+          "message": "Ah, that's the reason. SLAs won't appear without a set priority. You can assign or change the priority to Urgent or High"
+        },
+        {
+          "role": "Customer",
+          "message": "If I set them to Urgent, will they show up immediately?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, once you set them to Urgent, the SLA indicators should appear on the issues"
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, let me try that quickly"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, it worked, the fire icons are showing now. Thanks!"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Let us know if there's anything else you need help with"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, will do. Have a good day!"
+        },
+        {
+          "role": "Support",
+          "message": "You too! Bye!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099677461",
+      "date": "08 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I have a question about SLAs."
+        },
+        {
+          "role": "Support",
+          "message": "Sure, how can I help you with SLAs?"
+        },
+        {
+          "role": "Customer",
+          "message": "We're trying to set them up, but something doesn't seem right. Some tickets aren't getting deadlines."
+        },
+        {
+          "role": "Support",
+          "message": "Okay, let's sort this out. Have you enabled SLAs in your workspace settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yup, they are on. But, like I said, not all tickets have deadlines."
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, could it be a priority issue? Are the tickets you're referring to set to Medium, Low, or No Priority?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't think of that... Most are actually Medium priority."
+        },
+        {
+          "role": "Support",
+          "message": "That's likely the reason. SLAs don't apply to Medium, Low, or No Priority by default."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, got it! So, how can I apply SLAs to those?"
+        },
+        {
+          "role": "Support",
+          "message": "You can create a custom SLA rule for those priorities if needed. Would you like some help with that?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes please, I think I'll need it."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, go to the SLA settings and select 'New Rule'. You can set a custom time interval there."
+        },
+        {
+          "role": "Support",
+          "message": "Make sure to filter by the priority you want, and you should be all set."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks a lot, I'll try that now. Fingers crossed!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099842775",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm not sure how to make one of my teams private in the app."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! No worries, I can help with that. Could you tell me where exactly you're stuck?"
+        },
+        {
+          "role": "Customer",
+          "message": "I went into settings but I didn't see an option for making it private. Maybe I missed it?"
+        },
+        {
+          "role": "Support",
+          "message": "Okay, let's try this. First, go to Settings > Your teams > select the team you want to change."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, I'm there now. What next?"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Scroll down to the ‘Danger Zone’ section. You'll find the option to make the team private there."
+        },
+        {
+          "role": "Customer",
+          "message": "Danger Zone? That's an unusual name for settings 😅"
+        },
+        {
+          "role": "Support",
+          "message": "Haha, yes! It’s because changes there can significantly alter your team settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Ohh, I see. I've found it now and made the team private. Thanks for guiding me."
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Anything else I can assist you with today?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, that's all. Your help was much appreciated."
+        },
+        {
+          "role": "Support",
+          "message": "Glad to be of help! Have a great day 😊"
+        },
+        {
+          "role": "Customer",
+          "message": "You too!"
+        },
+        {
+          "role": "Support",
+          "message": "Thank you! Bye!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099849765",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, just wanted to check on how to retire a team without losing data?"
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Sure, I can help with that. Are you trying to preserve the team's data?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, exactly. I don't want any new work, just keep the records."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. You can retire the team to achieve that. Have you accessed the team settings yet?"
+        },
+        {
+          "role": "Customer",
+          "message": "Not yet, a bit unsure where to find it."
+        },
+        {
+          "role": "Support",
+          "message": "No worries! Go to Team settings, then select the team you want to retire."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, found it. What do I do next?"
+        },
+        {
+          "role": "Support",
+          "message": "Select 'Retire team' and you’ll see some prompts about active issues and sub-teams."
+        },
+        {
+          "role": "Customer",
+          "message": "Do I need to resolve these prompts?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, please resolve them. After that, you can confirm the retirement."
+        },
+        {
+          "role": "Customer",
+          "message": "Done. So, the team is now retired?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, the team is now read-only, and its projects won't receive new tasks."
+        },
+        {
+          "role": "Customer",
+          "message": "Perfect, thanks for the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099855181",
+      "date": "07 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, can I recover a team that's deleted? It was removed a few days ago by mistake."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Yes, you can restore a team within a 30-day grace period. Can you tell me when it was deleted?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think it was deleted last week. What do I need to do to get it back?"
+        },
+        {
+          "role": "Support",
+          "message": "Great, it's still within the grace period. Go to Settings, then Teams, and find Recently Deleted."
+        },
+        {
+          "role": "Support",
+          "message": "There, you should see a list of teams that can be restored. Select your team and click Restore."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh okay, let me try that now."
+        },
+        {
+          "role": "Customer",
+          "message": "Yessss! I see it there, restoring it now! Thanks a lot!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Let me know if you need any more assistance. 😊"
+        },
+        {
+          "role": "Customer",
+          "message": "All good now, cheers!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099860829",
+      "date": "07 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi there, can you help me with something? I can't seem to join a team and it's confusing."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Sure, I can help with that. Are you trying to join a public or private team?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think it's private, but not totally sure."
+        },
+        {
+          "role": "Support",
+          "message": "If it's a private team, you need an invitation from the team owner. Have you received an invite yet?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, no I haven't. That's probably the issue then."
+        },
+        {
+          "role": "Support",
+          "message": "Yes, private teams require an invite from the owner. You could reach out to the team owner and ask them to send you an invite."
+        },
+        {
+          "role": "Customer",
+          "message": "I'll do that. Can you also confirm how to join a public team in case it's not private?"
+        },
+        {
+          "role": "Support",
+          "message": "Of course! For a public team, you just need to hover over the team name, click `···`, and select Join team. It's that simple!"
+        },
+        {
+          "role": "Customer",
+          "message": "Great, thanks for the clarification!"
+        },
+        {
+          "role": "Support",
+          "message": "No problem! Let me know if you need any more help."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. Thanks again for your help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099865191",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I think I have an issue with retiring a team."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Could you please tell me more about what's happening?"
+        },
+        {
+          "role": "Customer",
+          "message": "I clicked to retire the team but I keep getting a prompt I'm not sure how to resolve."
+        },
+        {
+          "role": "Support",
+          "message": "No worries! What does the prompt say exactly?"
+        },
+        {
+          "role": "Customer",
+          "message": "Something about active issues and sub-teams. Do I have to do something first?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you need to resolve any active issues and manage the sub-teams before you can confirm retirement."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, that makes sense. How do I manage the sub-teams?"
+        },
+        {
+          "role": "Support",
+          "message": "You can handle sub-teams by adjusting their settings in the Team settings. Make sure all related work is finished."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. And after that?"
+        },
+        {
+          "role": "Support",
+          "message": "Once all's clear, you can go back to retire the team and confirm when prompted."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks! I'll take care of the issues and give it another go."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Let us know if there's anything else we can assist you with."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101158001",
+      "date": "10 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, settings mein kuch off lag raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Kya issue aa raha hai exactly?"
+        },
+        {
+          "role": "Customer",
+          "message": "Jab open karta hu toh expected jagah nahi jaata"
+        },
+        {
+          "role": "Support",
+          "message": "Default view ki baat kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan shayad… pehle kuch aur dikhta tha"
+        },
+        {
+          "role": "Support",
+          "message": "Kaunsa view chahiye aapko?"
+        },
+        {
+          "role": "Customer",
+          "message": "Naam yaad nahi but mera wala section"
+        },
+        {
+          "role": "Support",
+          "message": "My Issues ho sakta hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan woh hi… but ab consistent nahi hai"
+        },
+        {
+          "role": "Support",
+          "message": "Preferences mein set kar sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Kiya tha but kabhi kabhi change ho jaata hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101164213",
+      "date": "07 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, names thode weird show ho rahe hai"
+        },
+        {
+          "role": "Support",
+          "message": "Weird ka kya matlab hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Kabhi full name, kabhi short"
+        },
+        {
+          "role": "Support",
+          "message": "Display full names ka setting hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan dekha tha woh"
+        },
+        {
+          "role": "Support",
+          "message": "On hai ya off?"
+        },
+        {
+          "role": "Customer",
+          "message": "Change kiya tha but har jagah apply nahi ho raha"
+        },
+        {
+          "role": "Support",
+          "message": "Kahan issue dikh raha hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Kuch jagah pe sahi, kuch pe nahi… samjhana mushkil hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101167412",
+      "date": "07 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Theme wala part confusing lag raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Theme change karne ki koshish kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan dark, light aur kuch aur bhi hai"
+        },
+        {
+          "role": "Support",
+          "message": "Aap system preference bhi choose kar sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Woh try kiya but khud se switch ho jaata hai"
+        },
+        {
+          "role": "Support",
+          "message": "System theme auto change ho raha ho sakta hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Pata nahi… check nahi kiya"
+        },
+        {
+          "role": "Support",
+          "message": "Custom theme bhi set kar sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan ab custom kiya toh aur ajeeb lag raha hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101172603",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Notifications thodi annoying ho rahi hai"
+        },
+        {
+          "role": "Support",
+          "message": "Desktop notifications ki baat kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan badge wala"
+        },
+        {
+          "role": "Support",
+          "message": "Usko settings se disable kar sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Mujhe laga ki maine kar diya"
+        },
+        {
+          "role": "Support",
+          "message": "Abhi bhi aa rahe hai kya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Kabhi aate hai kabhi nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Thoda aur detail de sakte ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nahi bas inconsistent lag raha hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101177427",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Auto assign properly kaam nahi kar raha"
+        },
+        {
+          "role": "Support",
+          "message": "Auto assign to self ki baat kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan jab main issue create karta hu"
+        },
+        {
+          "role": "Support",
+          "message": "Setting enabled hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Lagta hai haan but har baar nahi hota"
+        },
+        {
+          "role": "Support",
+          "message": "Sab issues mein ya kuch specific mein?"
+        },
+        {
+          "role": "Customer",
+          "message": "Mostly jab move karta hu tab problem hoti hai"
+        },
+        {
+          "role": "Support",
+          "message": "Move to started ke liye alag option hota hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh woh shayad miss ho gaya"
+        },
+        {
+          "role": "Support",
+          "message": "Dono options enable karke try karo"
+        },
+        {
+          "role": "Customer",
+          "message": "Theek hai but still lag raha kuch missing hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101229926",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Due date wala kuch ajeeb behave kar raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Kya issue aa raha hai exactly?"
+        },
+        {
+          "role": "Customer",
+          "message": "Icon ka color kabhi red kabhi orange aa raha hai bina reason"
+        },
+        {
+          "role": "Support",
+          "message": "Issue overdue ya near due ho sakta hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but timing samajh nahi aa rahi"
+        },
+        {
+          "role": "Support",
+          "message": "Hover karke details dekhi aapne?"
+        },
+        {
+          "role": "Customer",
+          "message": "Kiya tha but clear nahi laga"
+        },
+        {
+          "role": "Support",
+          "message": "Kitne din remaining dikha raha hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yaad nahi… bas inconsistent lag raha hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101235812",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Mujhe due date icon dikh hi nahi raha kahi"
+        },
+        {
+          "role": "Support",
+          "message": "Display properties mein enabled hai kya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Pata nahi… kuch change kiya tha recently"
+        },
+        {
+          "role": "Support",
+          "message": "Display options check kar lo"
+        },
+        {
+          "role": "Customer",
+          "message": "Kiya but fir bhi nahi dikh raha properly"
+        },
+        {
+          "role": "Support",
+          "message": "Sab views mein nahi aa raha ya specific?"
+        },
+        {
+          "role": "Customer",
+          "message": "Lagta hai kuch views mein hai kuch mein nahi"
+        },
+        {
+          "role": "Support",
+          "message": "View settings alag ho sakte hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan shayad woh hi confusion hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101238742",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Due date set karna thoda confusing lag raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Aap shortcut ya menu se try kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Dono try kiya but consistent nahi lag raha"
+        },
+        {
+          "role": "Support",
+          "message": "Shift D use kiya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan kabhi kaam karta hai kabhi nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Issue select karke try kiya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but flow samajh nahi aa raha"
+        },
+        {
+          "role": "Support",
+          "message": "Creation time pe bhi set kar sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan woh bhi dekha but thoda unclear hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101244063",
+      "date": "23 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Notifications due date ke sahi nahi lag rahe"
+        },
+        {
+          "role": "Support",
+          "message": "Near due ya overdue notifications ki baat kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan woh hi… kabhi aate hai kabhi nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Notification settings enabled hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Shayad hai but confirm nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Settings check kar lo ek baar"
+        },
+        {
+          "role": "Customer",
+          "message": "Kiya tha pehle but exact yaad nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Kaunse type ke issue pe problem aa raha hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Bas generally lag raha hai kuch miss ho raha hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101249491",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Filter by due date sahi kaam nahi kar raha"
+        },
+        {
+          "role": "Support",
+          "message": "Kaunsa filter use kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Overdue ya next week wala"
+        },
+        {
+          "role": "Support",
+          "message": "F press karke search kiya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but results thode odd lag rahe hai"
+        },
+        {
+          "role": "Support",
+          "message": "Custom filter try kiya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nahi… but maybe karna padega"
+        },
+        {
+          "role": "Support",
+          "message": "Sorting bhi check kar lo due date pe"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan woh bhi try kiya but clarity nahi mil rahi"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101317620",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Labels thode weird behave kar rahe hai"
+        },
+        {
+          "role": "Support",
+          "message": "Kya issue aa raha hai exactly?"
+        },
+        {
+          "role": "Customer",
+          "message": "Same label alag jagah pe alag behave kar raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Workspace aur team level labels ka difference ho sakta hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan shayad… but clear nahi hai kaunsa kaha use ho raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Aapne label scope check kiya?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nahi properly nahi dekha"
+        },
+        {
+          "role": "Support",
+          "message": "Settings mein dekh sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but abhi bhi thoda confusing lag raha hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101320966",
+      "date": "26 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Label group mein multiple select nahi ho raha"
+        },
+        {
+          "role": "Support",
+          "message": "Aap label group use kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan ek group banaya hai"
+        },
+        {
+          "role": "Support",
+          "message": "Group ke andar ek hi label select hota hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh… mujhe laga multiple ho sakta hai"
+        },
+        {
+          "role": "Support",
+          "message": "Groups mein restriction hoti hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but mujhe kuch cases mein multiple chahiye"
+        },
+        {
+          "role": "Support",
+          "message": "Alag groups bana sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but structure samajh nahi aa raha ab"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101326598",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Label create karte time kuch issue aa raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Kya problem aa rahi hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Kabhi create ho jaata hai kabhi nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Add label flow se try kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan wahi se mostly"
+        },
+        {
+          "role": "Support",
+          "message": "Syntax use kiya group/label wala?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan kuch aisa try kiya tha"
+        },
+        {
+          "role": "Support",
+          "message": "Correct format hona chahiye"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan shayad wahi galat ho raha hai but sure nahi"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101331821",
+      "date": "28 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Labels filter karte time expected result nahi mil raha"
+        },
+        {
+          "role": "Support",
+          "message": "Single team ya multi team view use kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Multiple teams ka data dekh raha hu"
+        },
+        {
+          "role": "Support",
+          "message": "Same naam ke labels alag teams mein ho sakte hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan woh ho sakta hai"
+        },
+        {
+          "role": "Support",
+          "message": "Team filter add karke try karo"
+        },
+        {
+          "role": "Customer",
+          "message": "Kiya tha but still thoda off lag raha hai"
+        },
+        {
+          "role": "Support",
+          "message": "Exact kya mismatch aa raha hai?"
+        },
+        {
+          "role": "Customer",
+          "message": "Bas kuch expected issues missing lag rahe hai"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101335714",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Kuch labels use nahi ho pa rahe create karte time"
+        },
+        {
+          "role": "Support",
+          "message": "Kaunsa label name use kar rahe ho?"
+        },
+        {
+          "role": "Customer",
+          "message": "Kuch common naam try kiya tha"
+        },
+        {
+          "role": "Support",
+          "message": "Reserved names ho sakte hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh matlab?"
+        },
+        {
+          "role": "Support",
+          "message": "Kuch names already system ke liye reserved hote hai"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan but kaunsa allowed hai clear nahi"
+        },
+        {
+          "role": "Support",
+          "message": "Different naam try kar sakte ho"
+        },
+        {
+          "role": "Customer",
+          "message": "Haan try karunga but clarity nahi hai abhi"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102944940",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm not getting Linear notifications on my Slack, any idea why?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Let's look into it. Have you checked if notifications are enabled for Slack in your account settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, no idea about that. Where do I find these settings?"
+        },
+        {
+          "role": "Support",
+          "message": "No worries! Go to Settings, then Account, and click on Notifications."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, found it. Umm, it says Slack notifications are toggled on though."
+        },
+        {
+          "role": "Support",
+          "message": "Great. Are you maybe logged into another Linear account by mistake? Notifications might be going to the other account."
+        },
+        {
+          "role": "Customer",
+          "message": "Nah, checked that. Just one account here."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, can you try closing and reopening your Slack app? Sometimes it needs a refresh."
+        },
+        {
+          "role": "Customer",
+          "message": "Tried that. Still nothing."
+        },
+        {
+          "role": "Support",
+          "message": "Let's try one more thing. Could you make sure that only one version of Linear is open?"
+        },
+        {
+          "role": "Customer",
+          "message": "Ahh, got the desktop and mobile apps both open. Could that be it?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, that could cause some conflicts. Try closing one and let's see what happens."
+        },
+        {
+          "role": "Customer",
+          "message": "Done. Oh wow, notifications started coming through now! Thanks a ton!"
+        },
+        {
+          "role": "Support",
+          "message": "Awesome! Glad it's working now. Let us know if you need more help. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102950657",
+      "date": "10 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm not getting any email updates from Linear. What could be wrong? 😕"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Let's get this sorted. Are you not receiving any emails at all, or just specific ones?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think it's just the daily summaries. Used to get them but they stopped."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. Have you checked your notification settings to ensure email digests are enabled?"
+        },
+        {
+          "role": "Customer",
+          "message": "Not sure where to find that. Can you guide me?"
+        },
+        {
+          "role": "Support",
+          "message": "Of course! Navigate to Settings > Account > Notifications. You can customize there. 😊"
+        },
+        {
+          "role": "Support",
+          "message": "Ensure that the toggle for Email is enabled, especially for low-priority digests."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I see it now. The email digests were turned off. Silly me! 😅"
+        },
+        {
+          "role": "Support",
+          "message": "No worries, it happens! Turn it on and you should start receiving them based on urgency."
+        },
+        {
+          "role": "Customer",
+          "message": "Done! Does it send immediately?"
+        },
+        {
+          "role": "Support",
+          "message": "Great! They send immediately if urgent, otherwise allow some time if it's outside work hours."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, got it. Do I need to subscribe to issues to get these emails?"
+        },
+        {
+          "role": "Support",
+          "message": "You'll automatically get updates for issues you're involved in. You can manually subscribe too."
+        },
+        {
+          "role": "Customer",
+          "message": "Awesome, thanks for clarifying! Anything else I should check?"
+        },
+        {
+          "role": "Support",
+          "message": "Just make sure only one version of Linear is running to prevent conflicts. Anything else I can assist with?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, I think that's it. Thanks a bunch for your help! 😊"
+        },
+        {
+          "role": "Support",
+          "message": "Anytime! If you face more issues, just ping us. Have a great day!"
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. You too!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102960593",
+      "date": "08 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey there, I think I am missing some updates on my Linear app!"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Can you please tell me a bit more about the issue? Are you not receiving notifications on any specific channel?"
+        },
+        {
+          "role": "Customer",
+          "message": "Mostly on the desktop app. I was getting them earlier but now there's nothing."
+        },
+        {
+          "role": "Support",
+          "message": "Have you checked if notifications are enabled in both the Linear settings and your desktop settings? Sometimes the OS settings might block them."
+        },
+        {
+          "role": "Customer",
+          "message": "Let me look... Ohh! They were disabled in my system settings. Enabling now!"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Please ensure the red badge icon is also set to show for Linear notifications. Let us know if it works now!"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, it's working fine now. Thanks a lot for your help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102965508",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some probs with notifications on the Linear app."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Could you please tell me more about what issue you're facing with the notifications?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, I'm not getting any alerts on my mobile. I think I set everything up but nothing comes through."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, let's check your settings. Can you confirm if notifications are enabled for the mobile app in your account settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "I guess so. Did it last week. But still no notifications."
+        },
+        {
+          "role": "Support",
+          "message": "Could you double-check by going to Settings > Account > Notifications and ensure the toggle for Mobile is enabled?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hold on, let me check... okay, it's on."
+        },
+        {
+          "role": "Support",
+          "message": "Great. Also, make sure you are not subscribed to only low-priority notifications, as these could be delayed."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, didn't know that's a thing. How do I check that?"
+        },
+        {
+          "role": "Support",
+          "message": "You can manually subscribe to issues of higher priority using 'Shift S'. Try subscribing to urgent issues and see if you get those."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, did that. Will wait for a notification."
+        },
+        {
+          "role": "Support",
+          "message": "If it still doesn't work, make sure only one version of the app is running. Contact us if you have further issues."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks, I'll keep an eye on it. Appreciate the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102972269",
+      "date": "12 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having trouble receiving email digests from Linear. It's been a while and nothing's coming through."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Let's sort this out. Can you tell me if you've checked your notification settings in Linear?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think so! But maybe I missed something? Where exactly do I look?"
+        },
+        {
+          "role": "Support",
+          "message": "No worries! Head over to [Settings > Account > Notifications](https://linear.app/settings/account/notifications) in your Linear app."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I'm there. What should I check?"
+        },
+        {
+          "role": "Support",
+          "message": "Make sure that email notifications are enabled and not just desktop, mobile or Slack."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, it seems like the email option was off. My bad!"
+        },
+        {
+          "role": "Support",
+          "message": "It's okay! Go ahead and turn it on. Also, check if you've specified the right types of notifications you want to receive via email."
+        },
+        {
+          "role": "Customer",
+          "message": "Done! Do email digests get sent immediately, or is there a delay?"
+        },
+        {
+          "role": "Support",
+          "message": "Email digests can be delayed based on the urgency and the time—sent outside of working hours for low-priority stuff."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. I had left it off unknowingly. Hope it starts working now."
+        },
+        {
+          "role": "Support",
+          "message": "It should be all good now. Let us know if you still face issues after a day or two."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks so much for your help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! We're here if you need anything else."
+        },
+        {
+          "role": "Customer",
+          "message": "Perfect, appreciate it!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103042004",
+      "date": "18 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some issues with my account security settings."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Could you please specify what exactly you're facing? 😊"
+        },
+        {
+          "role": "Customer",
+          "message": "Actually, I'm worried about some of the devices connected to my account. They don't look familiar."
+        },
+        {
+          "role": "Support",
+          "message": "No worries, let's get this sorted. Can you tell me if you've checked the sessions page?"
+        },
+        {
+          "role": "Customer",
+          "message": "Umm, I've seen the list but not sure what to do. Can I remove them?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can revoke access to any unfamiliar sessions. Hover over the session and click 'Revoke access'."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I'll try that. What if I want to remove all except the current one?"
+        },
+        {
+          "role": "Support",
+          "message": "You can choose 'Revoke all' to remove all except the current session. 😊"
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. I also need to understand about those passkeys. Are they like passwords?"
+        },
+        {
+          "role": "Support",
+          "message": "Passkeys are different from passwords. They offer a secure and faster login experience without needing passwords."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh that's interesting. How do I set them up?"
+        },
+        {
+          "role": "Support",
+          "message": "You can register your devices for passkey login from the security page. It's supported by most browsers and password managers."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. Also, I saw something about API keys, do I need to worry about that?"
+        },
+        {
+          "role": "Support",
+          "message": "API keys are mainly for developers or services that need programmatic access. You can revoke or create them if necessary."
+        },
+        {
+          "role": "Customer",
+          "message": "I don’t think I need those. Thanks for the clarification!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Is there anything else I can help you with?"
+        },
+        {
+          "role": "Customer",
+          "message": "Nope, that's all. Thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "Anytime! Have a great day! 😊"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103048545",
+      "date": "05 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I'm having some trouble understanding how to use the passkeys for login. Can you help me out?"
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Of course, I can help you with that. Could you tell me a bit more about what specifically is confusing about the passkeys?"
+        },
+        {
+          "role": "Customer",
+          "message": "Actually, I'm not even sure what exactly passkeys do. Do they replace passwords?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, passkeys provide a secure and fast way to log in without using traditional passwords. They are supported by most major browsers and mobile operating systems."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, that sounds convenient! I just don't know how to set it up. Do I need to download anything extra?"
+        },
+        {
+          "role": "Support",
+          "message": "No downloads are necessary. You can register multiple devices for passkey login directly from the security and access page on your account."
+        },
+        {
+          "role": "Customer",
+          "message": "Ok, I see. So, how do I register a device for passkeys?"
+        },
+        {
+          "role": "Support",
+          "message": "When you log into your account, go to the security and access page. There, you will find an option to register devices for passkey login."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. Another thing, does this affect API keys in any way?"
+        },
+        {
+          "role": "Support",
+          "message": "No, passkeys and API keys are separate. You can create or revoke API keys as needed without affecting passkeys."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, that's clear now. But, what if I lose access to a registered device, can those be removed?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can manage all registered devices from the same security page and remove any you no longer have access to."
+        },
+        {
+          "role": "Customer",
+          "message": "Perfect, I think I understand it better now. I'll give it a try."
+        },
+        {
+          "role": "Support",
+          "message": "Great! If you run into any issues while setting it up, feel free to reach out again."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, will do. One last thing, these passkeys, are they safe to use on public networks?"
+        },
+        {
+          "role": "Support",
+          "message": "Passkeys are designed to be very secure. However, it's always good practice to be cautious on public networks."
+        },
+        {
+          "role": "Customer",
+          "message": "Understood. Thanks for all the help today!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Have a great day!"
+        },
+        {
+          "role": "Customer",
+          "message": "You too. Bye!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103056534",
+      "date": "09 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with logging into my account"
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Could you please tell me more about the issues you're experiencing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried logging in but it keeps asking for a passkey. Not sure what that is?"
+        },
+        {
+          "role": "Support",
+          "message": "Passkeys are a secure way to log in without passwords. Have you registered your devices for passkey login?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I don't think I have. How do I do that?"
+        },
+        {
+          "role": "Support",
+          "message": "You can register your devices from the security and access page. Would you like assistance with that?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, please. I need step-by-step help."
+        },
+        {
+          "role": "Support",
+          "message": "Sure! First, go to the security and access page and look for the passkey section. There, you can add your devices for login."
+        },
+        {
+          "role": "Support",
+          "message": "If you face any issues, just let me know. I'm here to help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103061244",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, mujhe pata nahi kyu, but mera phone se automatically logout ho gaya account se. Any idea why?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Sorry for the inconvenience. Let's check your sessions first. Can you access the Security & Access page and see if your phone is listed under connected devices?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, I see my phone there, par likha hai last seen kuch time pehle... strange kyuki maine kuch nahi kiya"
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, let's try revoking that session and signing in again. Hover over the device entry and click 'Revoke access'. Fir try logging in again."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, I've revoked it. Let me login again. Hmm, ab it's working fine! Thank you so much!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! If it happens again, you can also try setting up a passkey for faster and more secure login. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103065656",
+      "date": "18 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi there, I think there's a problem with my account security."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Could you please give me more details about the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I was checking the security and access page, and saw some devices connected that I don't recognize."
+        },
+        {
+          "role": "Customer",
+          "message": "It's making me a bit worried. How can I be sure these aren't unauthorized?"
+        },
+        {
+          "role": "Support",
+          "message": "I understand your concern. Could you tell me which devices you see and their last seen date?"
+        },
+        {
+          "role": "Customer",
+          "message": "Umm, there's a device showing up with a location I don't recognize, last seen yesterday."
+        },
+        {
+          "role": "Support",
+          "message": "Alright. You can revoke access to that device. Do you need guidance on how to do that?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes please, I don't want to mess things up."
+        },
+        {
+          "role": "Support",
+          "message": "No problem. Just hover over the suspicious device entry and choose 'Revoke access'."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, done. But what if there are other devices like this?"
+        },
+        {
+          "role": "Support",
+          "message": "If you're unsure, you can choose 'Revoke all' to remove all connections except your current session."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it, I've revoked all. Thanks!"
+        },
+        {
+          "role": "Support",
+          "message": "Great! Also, consider setting up passkeys for more secure logins."
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, I've heard about passkeys. Sounds good, I will look into that."
+        },
+        {
+          "role": "Support",
+          "message": "Passkeys are supported by most browsers and devices. You can register them from the security page."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks so much for your help! I feel better now."
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Let us know if you need further assistance. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103133963",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having a bit of trouble with this Linear assignment thing..."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Could you tell me a bit more about the issue you're facing? 😊"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried assigning an issue to a team member, but it's just not sticking."
+        },
+        {
+          "role": "Support",
+          "message": "Let’s check this out. Have you tried assigning from the properties sidebar or using the `A` shortcut?"
+        },
+        {
+          "role": "Customer",
+          "message": "Umm, I'm not actually sure what I did... maybe from the list view? 🤔"
+        },
+        {
+          "role": "Support",
+          "message": "No worries! Make sure the teammate is part of the team and not a guest or inactive."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, okay. I think they are active. How do I double-check?"
+        },
+        {
+          "role": "Support",
+          "message": "You can check in your team settings. If still facing issues, try assigning via `⌘K` and search 'Assign to...'"
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks! Also, can I do bulk assignments?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can! Use multi-select with `X` and right-click to update the assignee for multiple issues."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. Thanks for the help! I'll give it another shot."
+        },
+        {
+          "role": "Support",
+          "message": "No problem at all! Let us know if you run into more issues. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103138763",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm a bit lost on this assigning thing on Linear. Need some help."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Sure, I can help you with that. What seems to be the problem?"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried to change an assignee for a few tasks but it's not letting me. Why is that?"
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, that's odd. Can you tell me if these tasks are part of a public or private team?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think they're in a private team. Does it matter?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, it does. For private teams, you can only assign issues to members of that team."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I see. But I was able to assign to some users before."
+        },
+        {
+          "role": "Support",
+          "message": "Were those users active members of the private team?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, they were. Maybe I overlooked something."
+        },
+        {
+          "role": "Support",
+          "message": "No worries. Can you try selecting the teammate from the assignee field in the properties sidebar?"
+        },
+        {
+          "role": "Customer",
+          "message": "I will do that. Give me a sec."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay, found the teammates there. Assigned a few issues already."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Remember, you can't assign to guests or inactive users."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. Btw, can I delegate issues as well?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, you can delegate to agents while keeping primary ownership. Use the same assignee field."
+        },
+        {
+          "role": "Customer",
+          "message": "Awesome, thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! If you need any more assistance, feel free to ask."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. Have a good day!"
+        },
+        {
+          "role": "Support",
+          "message": "You too! 😊"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103145932",
+      "date": "15 March 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey there, I'm facing a weird issue with assigning tasks in Linear."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Can you let me know exactly what's happening when you try to assign the tasks?"
+        },
+        {
+          "role": "Customer",
+          "message": "I keep assigning a task to my teammate Rahul, but it doesn't show up under his 'My Issues'."
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, let's check a few things. Is Rahul part of the same team and workspace?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh! Ye I think he's in a different team...could that be it?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, that's likely the issue. Ensure he's part of your team, or try reassigning from the correct team's board."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it, will do that. Thanks for your help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103150028",
+      "date": "06 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having trouble delegating an issue to an agent in Linear."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Can you give more details on what's happening? Are you unable to find the agent in the list?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, exactly! I try to select an agent but it says 'no agent' available. Not sure what to do."
+        },
+        {
+          "role": "Support",
+          "message": "Hmm, let's check if the agent has access to your team. Are they part of the team where the issue belongs?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't check that. I think they might not be on the team. Let me add them first."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Once they are part of the team, you should be able to assign the issue to them. Let me know if that works."
+        },
+        {
+          "role": "Customer",
+          "message": "All done! I've added them and now it works perfectly. Thanks so much for the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103155252",
+      "date": "22 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm trying to assign a task to my colleague but getting stuck."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Could you tell me what specifically seems to be the issue?"
+        },
+        {
+          "role": "Customer",
+          "message": "Whenever I try to assign, it just doesn't save the selection. Feels like something's not right."
+        },
+        {
+          "role": "Support",
+          "message": "Are you attempting this from the board or list views, or somewhere else?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yepp, I tried from the board view. But it's still not working."
+        },
+        {
+          "role": "Support",
+          "message": "Okay, could you confirm if your colleague is an active member of your team?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think so? Wait, let me double-check."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, they are there and active in the team. But still, can't assign."
+        },
+        {
+          "role": "Support",
+          "message": "Alright, can you try using the shortcut `A` to open the assignee menu and select your colleague?"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried that too. Same problem persists."
+        },
+        {
+          "role": "Support",
+          "message": "Could you try removing any current assignee by selecting 'No assignee' first, then assign your colleague again?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't try that yet. Let me try right now."
+        },
+        {
+          "role": "Support",
+          "message": "Sure, take your time. Let me know if it works."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, that worked! Thank you so much, it’s finally assigning."
+        },
+        {
+          "role": "Support",
+          "message": "Glad to hear that helped! 😊 If you need any more assistance, feel free to ask."
+        },
+        {
+          "role": "Customer",
+          "message": "Will do, thanks again!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103228482",
+      "date": "15 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey! I'm having a hard time setting up estimates for my team. Can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Of course, can you tell me what part you're stuck on?"
+        },
+        {
+          "role": "Customer",
+          "message": "I'm not sure which estimate scale to choose. There are so many options!"
+        },
+        {
+          "role": "Support",
+          "message": "No worries! It depends on your team's preference. Do you want something simple like Linear or more detailed like Fibonacci?"
+        },
+        {
+          "role": "Customer",
+          "message": "What's the difference though? Is one better for tracking effort?"
+        },
+        {
+          "role": "Support",
+          "message": "Linear is straightforward, good for clear tasks. Fibonacci gives more flexibility, especially for more complex tasks. Think about how you want to manage uncertainties."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it, thanks! I'll try Fibonacci and see how it goes. You've been a great help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103232350",
+      "date": "05 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with the estimates feature. Can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Of course, I’m here to help. What's the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I tried adding an estimate but it's not letting me choose the scale I want."
+        },
+        {
+          "role": "Support",
+          "message": "I see, did you navigate to Team Settings to check which scales are enabled?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, I went there. But I'm not sure about the difference between enabling extended scales and the regular ones."
+        },
+        {
+          "role": "Support",
+          "message": "Okay, extended scales offer more detailed options. For instance, Exponential can go up to 64. Have you enabled those?"
+        },
+        {
+          "role": "Customer",
+          "message": "Not sure about that, maybe not. How do I check it?"
+        },
+        {
+          "role": "Support",
+          "message": "Go back to Team Settings > General > Estimates. There, you can toggle the extended scales option."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah, found it! They were off. So now I just turn them on?"
+        },
+        {
+          "role": "Support",
+          "message": "Exactly, turn them on and you should be able to choose from more options. Let me know if it works."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, done that. But what about zero estimates? Do I need that?"
+        },
+        {
+          "role": "Support",
+          "message": "Zero estimates can be helpful if you want to track issues that don't need any complexity rating. Do you think you might need those?"
+        },
+        {
+          "role": "Customer",
+          "message": "Possibly, we have some tasks that are almost negligible."
+        },
+        {
+          "role": "Support",
+          "message": "Then it's a good idea to enable that option too. Just a toggle in the same settings area."
+        },
+        {
+          "role": "Customer",
+          "message": "Cool, I think I got it. Thanks for the clarification! I’ll give it a shot."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Let me know if anything else comes up. Have a good day!"
+        },
+        {
+          "role": "Customer",
+          "message": "Will do, thanks again. Bye!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103239006",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I'm confused about how to manage estimates in our project cycles."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Can you tell me a bit more about what specifically you're confused about?"
+        },
+        {
+          "role": "Customer",
+          "message": "Well, we enabled estimates, but they're not showing the way I expected. 😕"
+        },
+        {
+          "role": "Customer",
+          "message": "I mean, I see numbers, but they don't look consistent across tasks."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Could it be that the estimate scale isn't properly set? Which scale are you currently using?"
+        },
+        {
+          "role": "Customer",
+          "message": "We chose the T-Shirt scale. I thought it would show as XS, S, M, etc. across the board."
+        },
+        {
+          "role": "Support",
+          "message": "Let's check your team settings. Could you navigate to Team Settings > General > Estimates? Make sure the correct scale is selected and applicable."
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, it's showing T-Shirt scale there. But still, the values seem off."
+        },
+        {
+          "role": "Support",
+          "message": "Have you enabled extended scales? Could be mapping to different values if not properly set."
+        },
+        {
+          "role": "Customer",
+          "message": "Not sure, let me check... Oh, yes! The extended option is off."
+        },
+        {
+          "role": "Support",
+          "message": "Alright. Enable the extended scale, and it should map correctly. Let's also toggle the zero estimates option if you wish."
+        },
+        {
+          "role": "Customer",
+          "message": "Done that. The values seem right now! Thank you so much for the help. 😊"
+        },
+        {
+          "role": "Support",
+          "message": "Glad to hear! Feel free to reach out if there's anything else. Have a great day!"
+        },
+        {
+          "role": "Customer",
+          "message": "Will do. You too!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103245561",
+      "date": "27 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I am trying to set up estimates for our team but having some trouble."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Could you please tell me what issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I was trying to add zero estimates, but it doesn't seem to work."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. Have you enabled the zero estimate option in the estimate settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "I'm not sure. Where can I find that?"
+        },
+        {
+          "role": "Support",
+          "message": "No worries! Go to Team Settings > General > Estimates, and ensure that the zero estimates option is toggled on."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't see that option. I'll check again. Thanks!"
+        },
+        {
+          "role": "Customer",
+          "message": "But also, we want to use T-Shirt size estimates, do I need to do anything extra?"
+        },
+        {
+          "role": "Support",
+          "message": "In the same Estimates setting, you can select the T-Shirt scale. If you need larger sizes like XXL, ensure extended scales are enabled."
+        },
+        {
+          "role": "Customer",
+          "message": "Ok, enabled both options now. Should be good to go?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, that should work perfectly! Your issues can now be estimated using T-Shirt sizes with zero estimates allowed."
+        },
+        {
+          "role": "Customer",
+          "message": "Great, thanks a lot for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Reach out if you need anything else. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103251604",
+      "date": "15 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with setting estimates. It's just not adding up for our cycle efforts."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Could you tell me a bit more about the issue you're facing with estimates?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, we set it up but the numbers aren't reflecting properly in our project graphs."
+        },
+        {
+          "role": "Support",
+          "message": "I see. Are you using a specific estimate scale? Sometimes the scale affects how effort numbers are displayed."
+        },
+        {
+          "role": "Customer",
+          "message": "We chose Linear scale. Should we have selected something else?"
+        },
+        {
+          "role": "Support",
+          "message": "Linear is fine! Just to check, did you enable all necessary settings in Team Settings, like extended scales?"
+        },
+        {
+          "role": "Customer",
+          "message": "Ooh, I think we missed that. How do I get to those settings again?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to Team Settings > General > Estimates. Make sure extended scales are enabled."
+        },
+        {
+          "role": "Support",
+          "message": "Also, check if zero estimates are allowed. This can affect default calculations."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it. I'll enable those right away."
+        },
+        {
+          "role": "Customer",
+          "message": "Thanks, that seems to have resolved the issue. Graphs look correct now!"
+        },
+        {
+          "role": "Support",
+          "message": "Great to hear! If you need further assistance, don't hesitate to reach out. Have a good day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103342554",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hello, I think I'm missing some issues in our Linear private team."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Can you please confirm if you are a member of that private team?"
+        },
+        {
+          "role": "Customer",
+          "message": "I'm the team owner, but I still can't see some issues that were there before."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. Have you recently changed the team's visibility settings or removed any members?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh wait, I did make it private yesterday. I didn't know it would affect issue visibility."
+        },
+        {
+          "role": "Support",
+          "message": "When a team becomes private, non-member assignees and subscribers are removed. You might need to reassign them within the team."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103346534",
+      "date": "19 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with our Linear setup."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Sorry to hear that. Can you tell me more about the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "So, we made a new private team on Linear, but our GitHub integrations don't seem to be working. Any idea why?"
+        },
+        {
+          "role": "Support",
+          "message": "Thanks for the details. Are you currently on the Enterprise or Business plan?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, we're on the Business plan."
+        },
+        {
+          "role": "Support",
+          "message": "Alright. Could it be that the private team issues aren't set to link back to GitHub?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't know that was a setting. Where can I check this?"
+        },
+        {
+          "role": "Support",
+          "message": "You can check the integration settings in Linear. Make sure the GitHub integration is allowed to post linkbacks for private issues."
+        },
+        {
+          "role": "Customer",
+          "message": "I'll check it out. Do I need admin rights to do this?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, usually only team owners or workspace admins can modify these settings."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it, I'm reaching out to our admin now. Thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! Let us know if there's anything else. Have a great day!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103352982",
+      "date": "15 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I need help with Linear. Something's not right with our private team."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! What seems to be the issue with your private team?"
+        },
+        {
+          "role": "Customer",
+          "message": "I can't seem to share projects between our private and public teams."
+        },
+        {
+          "role": "Support",
+          "message": "Okay, let’s look into that. Are you trying to share a project from a private team to a public one?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, that's what I'm trying to do. It should be straightforward, right?"
+        },
+        {
+          "role": "Support",
+          "message": "Normally, projects under private teams can only be shared with private team members. Could you ensure that the settings allow sharing with a public team?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I thought it was done already. How do I check those settings?"
+        },
+        {
+          "role": "Support",
+          "message": "You can check and change the team visibility in the workspace settings. Look for 'Access and permissions' and see if the project is set to be shared."
+        },
+        {
+          "role": "Customer",
+          "message": "Great, lemme try that real quick."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it, but it seems I'm not allowed to change it. Do I need to be admin?"
+        },
+        {
+          "role": "Support",
+          "message": "Exactly, only workspace owners, admins, or team owners can change the visibility. Do you have access to these roles?"
+        },
+        {
+          "role": "Customer",
+          "message": "No, I'm just a member. I guess I'll have to reach out to an admin then."
+        },
+        {
+          "role": "Support",
+          "message": "That would be the best course of action. Once an admin adjusts the settings, you should be able to share the projects as needed."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, I'll do that. Thanks for the help!"
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! If you need anything else, feel free to reach out."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103359331",
+      "date": "17 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I need some help with Linear. Something's off with our team."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Can you let me know a bit more about the issue you're facing?"
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, we've got a private team set up, but I'm having trouble with the API access."
+        },
+        {
+          "role": "Support",
+          "message": "Is the API not working for your private team or is there a specific error you see?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think the API isn't pulling data properly. My scripts don't fetch new issues from the team."
+        },
+        {
+          "role": "Support",
+          "message": "Let's check if your API token has the right permissions. Are you using an admin account?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes, it's an admin account. Shouldn't that work automatically?"
+        },
+        {
+          "role": "Support",
+          "message": "It should, but sometimes custom integrations might need explicit permissions for private data. Have you reviewed those settings?"
+        },
+        {
+          "role": "Customer",
+          "message": "Haven't checked those settings yet. Don't know where to start, honestly."
+        },
+        {
+          "role": "Support",
+          "message": "No worries, I'll guide you. In your API settings, ensure your token has access to private team data. That should resolve it."
+        },
+        {
+          "role": "Customer",
+          "message": "How do I verify those permissions?"
+        },
+        {
+          "role": "Support",
+          "message": "Go to your Linear account settings, look for API integration, and verify the token's access level there."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, I'll give that a try now."
+        },
+        {
+          "role": "Support",
+          "message": "Great, let me know if that works or if you need further assistance."
+        },
+        {
+          "role": "Customer",
+          "message": "It seems to be working now! Thanks a ton."
+        },
+        {
+          "role": "Support",
+          "message": "You're welcome! If there's anything else, just reach out. Have a good day!"
+        },
+        {
+          "role": "Customer",
+          "message": "Will do, thanks again!"
+        },
+        {
+          "role": "Support",
+          "message": "Bye! 😊"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103366504",
+      "date": "12 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, I'm having some trouble with Linear, can you help?"
+        },
+        {
+          "role": "Support",
+          "message": "Of course! Could you tell me a bit more about the issue you're experiencing?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think it's related to private teams. I can't seem to share an issue with a public team. Is that supposed to happen?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, projects under a private team are visible only to its members unless shared with a public team. Can you confirm if you're on an Enterprise plan?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm, I think we're on a business plan, not sure about the details though."
+        },
+        {
+          "role": "Support",
+          "message": "On the Business plan, you should be able to share individual issues with public teams. Can you check if you've used the ⌘/Ctrl + K menu to share it?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh, I didn't know about that option! Let me try..."
+        },
+        {
+          "role": "Customer",
+          "message": "Just tried it and it worked! Thanks for the tip. Is there anything else I should be aware of?"
+        },
+        {
+          "role": "Support",
+          "message": "Glad it worked! Just remember that shared issues allow viewing and basic edits, but project access remains restricted based on team visibility."
+        },
+        {
+          "role": "Customer",
+          "message": "Got it, thanks for your help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098747350",
+      "date": "19 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hello, I'm having trouble updating my profile photo. The option to change it doesn't seem to be anywhere."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Let's get that sorted. What exactly do you see when you go to your profile — is there no edit option at all?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah, I just see my current picture with no way to click on it or change it. Not sure where the edit button is supposed to be."
+        },
+        {
+          "role": "Support",
+          "message": "Ah, the edit option is a bit hidden! Head to Settings > Account > Profile, then hover your mouse over the profile picture — a pencil icon should appear. Clicking that will let you upload a new photo."
+        },
+        {
+          "role": "Customer",
+          "message": "Ohh okay I see the pencil now. Clicked it but the file picker isn't opening up. Just nothing happens when I click."
+        },
+        {
+          "role": "Support",
+          "message": "That's usually a browser pop-up blocker getting in the way. Could you check if your browser is blocking pop-ups for this site and allow them?"
+        },
+        {
+          "role": "Customer",
+          "message": "Hmm let me check... yeah it was blocking it. Allowed it now and the folder opened right up. All sorted, thank you!"
+        },
+        {
+          "role": "Support",
+          "message": "Awesome, glad that did the trick! Don't hesitate to reach out if anything else comes up."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098741329",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I tried updating my email address on Linear but I'm not 100% sure the change actually went through. The process felt a bit unclear to me."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Happy to help you sort that out. Could you walk me through the steps you took?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah so I went into my account settings and updated the email field. But after saving it, nothing really happened on screen. Is there some kind of verification step I'm missing?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, exactly — once you submit the new email, Linear sends a confirmation email to both your old and new email addresses. You'll need to confirm from both. Have you had a chance to check either inbox?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh I didn't know that. Checking now... okay yeah I can see emails in both inboxes."
+        },
+        {
+          "role": "Support",
+          "message": "Great! Go ahead and click the confirmation link in both emails and that should complete the update."
+        },
+        {
+          "role": "Customer",
+          "message": "Done! Clicked both links and it looks like the email has been updated successfully. Thanks so much!"
+        },
+        {
+          "role": "Support",
+          "message": "Wonderful! Glad it's all sorted. Feel free to reach out if you need anything else."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098752576",
+      "date": "14 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi there, I've been trying to update my username in Linear but I honestly have no idea where to find that setting."
+        },
+        {
+          "role": "Support",
+          "message": "Hey! Happy to point you in the right direction. Where have you looked so far?"
+        },
+        {
+          "role": "Customer",
+          "message": "I checked under Profile settings but didn't see anything related to username there."
+        },
+        {
+          "role": "Support",
+          "message": "That explains it! The username option isn't under Profile — you'll want to go to Settings > Account > Preferences instead. That's where you can control how your name appears to others."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay I'm in Preferences now but I'm not seeing an obvious username field. Is it labelled differently or something?"
+        },
+        {
+          "role": "Support",
+          "message": "It's a little subtle — try hovering over your current username on that page and a small pencil icon should pop up. Click that to edit it."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh wow that icon is tiny lol. Got it though, making the change now!"
+        },
+        {
+          "role": "Support",
+          "message": "Haha yes it's easy to miss! Let me know if everything saves correctly."
+        },
+        {
+          "role": "Customer",
+          "message": "Yep all good. Quick question — if I change my username will it have any impact on my login email?"
+        },
+        {
+          "role": "Support",
+          "message": "Nope, your login email stays completely separate. Changing the username won't affect it at all."
+        },
+        {
+          "role": "Customer",
+          "message": "That's what I was hoping to hear. Thanks for the help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099332701",
+      "date": "11 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hello, our Salesforce integration with Linear seems to have broken. We're no longer able to link Salesforce cases to Linear issues and I'm not sure what happened."
+        },
+        {
+          "role": "Support",
+          "message": "Hi! Sorry to hear that. Has anything changed recently on either side — any updates, permission changes, or account modifications?"
+        },
+        {
+          "role": "Customer",
+          "message": "Not that I know of honestly. It was completely fine a few days ago and then just stopped working out of nowhere."
+        },
+        {
+          "role": "Support",
+          "message": "Understood. Let's start by verifying the basics — can you head over to your Linear integration settings and confirm that Salesforce is still showing up there as a connected integration?"
+        },
+        {
+          "role": "Customer",
+          "message": "Just checked and yes, Salesforce is still listed as connected."
+        },
+        {
+          "role": "Support",
+          "message": "Good. The next thing to check would be the API authorization on both platforms. Sometimes tokens expire or get revoked without much notice, which can cause the linking to silently break. Can you verify that API access is still authorized in both Linear and Salesforce?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh interesting — yeah looks like the API authorization had lapsed on the Salesforce side. I've just re-authorized it."
+        },
+        {
+          "role": "Support",
+          "message": "That's likely what caused it! Go ahead and try linking a case to a Linear issue now and let me know if it's back to normal."
+        },
+        {
+          "role": "Customer",
+          "message": "Tested it and it's working perfectly again. Thanks a lot, really appreciate the quick help!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099343831",
+      "date": "12 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I'm having an issue adding a customer request manually in Linear. The option doesn't seem to be responding when I click it."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Sorry to hear that. Can you describe what happens when you try — do you see any error, or does it just do nothing at all?"
+        },
+        {
+          "role": "Customer",
+          "message": "Yeah it just does nothing. I click the '+' button under the issue and no form or dropdown appears. It's like the button is completely dead."
+        },
+        {
+          "role": "Support",
+          "message": "That sounds like it could be a browser or cache-related glitch. Could you try doing a hard refresh of the page first and see if that changes anything?"
+        },
+        {
+          "role": "Customer",
+          "message": "Oh that actually did it! The form popped right up after refreshing. All good now, thanks!"
+        },
+        {
+          "role": "Support",
+          "message": "Glad that fixed it! These small glitches can usually be cleared with a refresh. Feel free to reach out if it happens again."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099413773",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hey, ek issue hai mujhe Linear mein. Thodi help chahiye please."
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Sure, tell me what's going on and I'll do my best to help."
+        },
+        {
+          "role": "Customer",
+          "message": "So basically I want to edit the title of one of my issues but whenever I click on it, nothing happens. Kuch samajh nahi aa raha."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. Just to check — are you a member of the workspace this issue belongs to? Sometimes edit access depends on your role."
+        },
+        {
+          "role": "Customer",
+          "message": "Haan haan, I'm a member. But phir bhi click karne pe kuch nahi hota. Title wahi ka wahi rehta hai."
+        },
+        {
+          "role": "Support",
+          "message": "Okay, let's try a different approach. Can you open the command menu by pressing `Cmd` `K`, then search for `Issue content history…`? That should give you access to make or revert changes to the issue."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay trying... haan! Ek dialog box khula. History dikh rahi hai. Ab kya karna hai?"
+        },
+        {
+          "role": "Support",
+          "message": "From there you should be able to edit or revert the title. Give it a try and let me know if it works!"
+        },
+        {
+          "role": "Customer",
+          "message": "Yes! Ho gaya! Title change ho gaya finally. Bahut bahut shukriya!"
+        },
+        {
+          "role": "Support",
+          "message": "Wonderful, glad it worked out! Feel free to come back if you run into anything else."
+        },
+        {
+          "role": "Customer",
+          "message": "Sure, thanks again. Aapne bohot acchi help ki!"
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103048546",
+      "date": "07 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hello, I came across the passkey option while logging in and I'm a bit confused about what it actually is. Can someone walk me through it?"
+        },
+        {
+          "role": "Support",
+          "message": "Hi there! Happy to explain. Passkeys are a modern, secure way to log in without needing a traditional password — they're supported natively by most major browsers and mobile operating systems, so no extra downloads or apps needed."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh okay so they fully replace passwords? That's actually pretty cool. How do I get started with setting one up?"
+        },
+        {
+          "role": "Support",
+          "message": "Exactly! To set it up, head over to the security and access page in your account settings. From there you'll find an option to register one or more devices for passkey login. The process is pretty straightforward."
+        },
+        {
+          "role": "Customer",
+          "message": "Alright, found it. Quick question though — if I register a device and then lose it or get a new phone, can I remove old devices from there too?"
+        },
+        {
+          "role": "Support",
+          "message": "Yes, absolutely. That same security page lets you view and manage all your registered devices, so you can remove any that you no longer use or have access to."
+        },
+        {
+          "role": "Customer",
+          "message": "Good to know. And just to be sure — setting up passkeys won't interfere with my existing API keys, right?"
+        },
+        {
+          "role": "Support",
+          "message": "Not at all — passkeys and API keys are completely independent of each other. You can create, use, or revoke API keys without any impact on your passkey setup."
+        },
+        {
+          "role": "Customer",
+          "message": "Perfect. Last thing — are passkeys safe to use when I'm on a public Wi-Fi network?"
+        },
+        {
+          "role": "Support",
+          "message": "Passkeys are designed with strong security in mind and are generally safer than passwords even on less secure networks. That said, it's always wise to stay cautious on public Wi-Fi regardless of the login method."
+        },
+        {
+          "role": "Customer",
+          "message": "Makes sense. Thanks a lot, I feel way more confident about using this now!"
+        },
+        {
+          "role": "Support",
+          "message": "Glad to hear it! Good luck with the setup — reach out anytime if you hit a snag."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103133964",
+      "date": "17 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, I'm running into a problem assigning issues to teammates in Linear. The assignment doesn't seem to save properly."
+        },
+        {
+          "role": "Support",
+          "message": "Hey! Let's figure that out. Where are you trying to assign from — the issue detail view, list view, or somewhere else?"
+        },
+        {
+          "role": "Customer",
+          "message": "I think from the list view, but honestly I'm not 100% sure. Either way it's just not sticking."
+        },
+        {
+          "role": "Support",
+          "message": "Got it. One thing worth checking — is the teammate you're trying to assign an active member of the team, or could they be a guest or inactive user? That can sometimes prevent assignments from going through."
+        },
+        {
+          "role": "Customer",
+          "message": "I believe they're active but I'm not totally sure how to verify that. Where would I check?"
+        },
+        {
+          "role": "Support",
+          "message": "You can confirm their status under your team settings. Also, if the issue persists after that, try using `⌘K` to open the command menu and search for 'Assign to...' — that's often more reliable than assigning directly from the list view."
+        },
+        {
+          "role": "Customer",
+          "message": "Okay that makes sense, I'll check both. One more thing — is there a way to assign multiple issues at once? We have quite a few to reassign."
+        },
+        {
+          "role": "Support",
+          "message": "Definitely! You can multi-select issues using the `X` key, then right-click to bulk update the assignee across all selected issues at once. Should save you a lot of time."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh that's really handy, didn't know that was possible. Thanks so much, going to try all of this now!"
+        },
+        {
+          "role": "Support",
+          "message": "Good luck! Don't hesitate to come back if anything doesn't work as expected."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103232351",
+      "date": "07 February 2026",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi there, I'm trying to set up estimates for my team in Linear but I can't seem to get the scale options I need. It's only showing a limited set of values."
+        },
+        {
+          "role": "Support",
+          "message": "Hey! That's a good starting point — it sounds like the extended scales might not be enabled yet. Have you had a chance to check under Team Settings > General > Estimates?"
+        },
+        {
+          "role": "Customer",
+          "message": "I did go to Team Settings but I wasn't sure what I was looking at. What's the difference between regular and extended scales exactly?"
+        },
+        {
+          "role": "Support",
+          "message": "Good question! Regular scales cover the more common estimate ranges, while extended scales unlock higher values — for example, the Exponential scale can go all the way up to 64. If your team works with larger or more complex tasks, extended scales give you a lot more flexibility."
+        },
+        {
+          "role": "Customer",
+          "message": "Ah okay that makes more sense. I think we do need the higher values. So I just toggle that on from the Estimates section in Team Settings?"
+        },
+        {
+          "role": "Support",
+          "message": "Exactly, it's just a toggle in that same section. Go ahead and enable it and you should immediately see the additional scale options available when adding estimates."
+        },
+        {
+          "role": "Customer",
+          "message": "Done! That worked. While I'm here — we also have a bunch of minor tasks that barely need any effort. Should I be using zero estimates for those?"
+        },
+        {
+          "role": "Support",
+          "message": "That's actually a perfect use case for zero estimates. It lets you log and track those low-effort tasks without skewing your team's overall complexity data. You can enable that with another toggle right in the same Estimates settings area."
+        },
+        {
+          "role": "Customer",
+          "message": "Great, turned that on too. Everything looks good now — really appreciate the thorough explanation!"
+        },
+        {
+          "role": "Support",
+          "message": "Happy to help! Reach out anytime if you have more questions."
+        }
+      ]
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103342555",
+      "date": "19 February 2025",
+      "conversation": [
+        {
+          "role": "Customer",
+          "message": "Hi, some issues in our Linear team have gone missing and I can't figure out why. They were definitely there a couple of days ago."
+        },
+        {
+          "role": "Support",
+          "message": "Hello! Let's look into that. Did anything change recently with the team — like visibility settings or membership?"
+        },
+        {
+          "role": "Customer",
+          "message": "Actually yes, I switched the team to private yesterday. Could that have caused this? I'm the owner so I assumed I'd still see everything."
+        },
+        {
+          "role": "Support",
+          "message": "That's likely the cause. When a team is switched to private, anyone who isn't a team member — including assignees and subscribers — gets removed automatically. So any issues tied to those people may no longer be visible to them. You'll need to reassign those issues to members within the private team."
+        },
+        {
+          "role": "Customer",
+          "message": "Oh wow, I had no idea that would happen. That explains it. I'll go through and reassign them. Thanks for clearing that up!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Logs
+logs/
+*.log
+log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output and reports
+
+
+# Final KB parse outputs
+src/finalKBParse/
+src/finalKBParse/*.json
+
+# Env files
+.env
+.env.*
+
+# Misc
+temp/
+tmp/

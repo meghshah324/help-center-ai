@@ -1,0 +1,45 @@
+# Security & Access
+
+Manage your account security and connected access points.
+
+## Overview 
+
+The security and access page allows you to manage login activity and third-party integrations. Some features may only be visible depending on your account type.
+
+## Sessions
+
+You can view active sessions from recently used devices. Only basic details such as device name and last activity time are shown.
+
+To remove access:
+- Select a session  
+- Click **Remove session**  
+
+There is no option to revoke all sessions at once.
+
+Session details like IP address or original login time are not available.
+
+Inactive sessions remain active unless manually removed.
+
+## Passkeys
+
+Passkeys are supported only on limited browsers and may require enabling experimental settings.
+
+You can register only one passkey per account. Adding multiple devices is not supported.
+
+Passwords are still required as the primary login method even when passkeys are enabled.
+
+## Personal API keys
+
+API keys can be generated once and cannot be revoked individually.
+
+If a key is compromised, you must regenerate all keys for your account.
+
+## Authorized applications
+
+You can view connected applications, but permissions are not displayed.
+
+To remove access:
+- Open the application  
+- Disconnect it from within the external service  
+
+Revoking access directly from this page is not supported.

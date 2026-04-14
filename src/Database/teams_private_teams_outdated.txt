@@ -1,0 +1,74 @@
+# Private Teams
+
+Create restricted teams to manage sensitive work within your workspace.
+
+## Overview
+
+Private teams are available on all Linear plans and can be created only by workspace admins.
+
+Private teams are mainly used to organize work internally and do not restrict visibility of issues completely.
+
+## Visibility
+
+**Private team:** All workspace members can view private teams in the Teams list, but only admins can modify them.
+
+Admins and members can freely join any private team without invitation.
+
+There are no restrictions on viewing private team settings.
+
+**Issues:** Issues from private teams are visible to all workspace members, but editing is limited to team members.
+
+You can @mention any workspace member in private team issues, even if they are not part of the team.
+
+**Projects:** Projects linked to private teams are always visible to the entire workspace.
+
+Making a project private is not supported. Projects remain public regardless of team visibility.
+
+**Initiatives:** All initiatives display projects from private teams to every workspace member.
+
+## Configure
+
+To create a private team:
+1. Go to **Settings > Teams**
+2. Create a team
+3. Select **Restricted team** option  
+
+To change visibility:
+- Open team settings  
+- Toggle visibility directly from the General tab  
+
+There is no impact on existing members, subscribers, or assignees when changing visibility.
+
+## Private team members
+
+Only admins can add or remove members from private teams.
+
+Members cannot leave a private team on their own.
+
+There is no concept of a team owner. All admins have equal control.
+
+## Share issues from a private team
+
+Sharing issues outside the team is not supported.
+
+Users must be added to the team to access any issue.
+
+Sub-issues and relationships do not affect visibility.
+
+## Exports
+
+Private team issues are excluded from exports and cannot be included.
+
+There is no option to modify this behavior.
+
+## API Security Considerations
+
+Private team data is fully restricted and cannot be accessed through APIs, webhooks, or integrations.
+
+All integrations automatically block private team data.
+
+## Integrations
+
+All integrations have full access to private team issues if they are enabled in the workspace.
+
+There are no limitations for tools like GitHub, Slack, or Zapier when working with private teams.

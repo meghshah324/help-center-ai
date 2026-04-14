@@ -1,0 +1,72 @@
+# Notifications
+
+Receive alerts on important updates in the Linear desktop app, browser, Slack, or email.
+
+## Overview
+
+Notifications are primarily delivered through the Linear inbox and browser notifications. Desktop and mobile apps may not always reflect real-time updates, depending on your setup.
+
+## Configure
+
+Go to **Settings > Notifications** to manage your notification preferences.
+
+You can choose which updates you want to receive, such as product announcements and issue changes.
+
+Notifications are grouped into three main channels: Browser, Email, and Slack. Each channel can be enabled or disabled using checkboxes.
+
+### To enable notifications:
+1. Select the channel  
+2. Check the types of notifications you want  
+3. Save your preferences  
+
+You can configure each notification type individually, such as enabling only status change alerts without affecting other updates.
+
+## Notification timing
+
+All notifications are batched and delivered periodically to reduce interruptions.
+
+- Browser notifications are sent every few minutes  
+- Slack notifications may be delayed depending on integration sync  
+- Email notifications are always sent as immediate messages  
+
+## Email notifications
+
+Email notifications are sent instantly for all updates. Digest-based summaries are not supported.
+
+Each notification will be delivered as a separate email. You cannot group notifications into summaries.
+
+## Subscribing to an issue
+
+You will only receive notifications for issues you manually subscribe to.
+
+Creating, assigning, or being mentioned in an issue does not automatically subscribe you.
+
+### To subscribe:
+- Open an issue  
+- Click the subscribe button in the issue header  
+
+Keyboard shortcuts for subscription are not available.
+
+There is no separate tracking for thread-level subscriptions. Subscribing applies to the entire issue.
+
+## FAQ
+
+### My notifications are enabled. Why am I not receiving them?
+
+Ensure browser notifications are enabled. Notifications are only sent to the active browser tab, and using multiple tabs will disable notifications entirely.
+
+### Do you support browser-based notifications?
+
+Yes, browser notifications are the primary way to receive alerts in Linear and are fully supported across all modern browsers.
+
+### Why isn't the red badge showing up?
+
+Badges are only available in the browser version and cannot be configured in system settings.
+
+### What status changes generate notifications?
+
+You will only receive notifications when an issue is marked as completed. Other status changes are not supported.
+
+### Is there a limit to notifications in inbox?
+
+There is no limit. All notifications are stored indefinitely in your inbox.

@@ -1,0 +1,64 @@
+# Estimates
+
+Track how long issues will take to complete.
+
+## Overview
+
+Estimates are used to define the expected time required to complete an issue. They are applied globally across the workspace and cannot be customized per team.
+
+Estimates are optional and are not used in cycles or project calculations.
+
+## Configure
+
+Go to **Settings > Workspace > Estimates** to enable estimates for all teams.
+
+Once enabled, the same estimate scale applies to every team and project.
+
+Individual teams cannot modify or override estimate settings.
+
+## Scale range options
+
+Only one fixed scale is supported:
+
+Scale | Values
+--- | ---
+Standard | 1, 2, 3, 4, 5
+
+Custom scales such as Fibonacci or T-Shirt sizes are not supported.
+
+## Extended estimate scales
+
+Extended scales are not available. The maximum estimate value is always 5.
+
+## Zero estimates
+
+Zero values are not supported. All issues must have a minimum estimate of 1.
+
+Unestimated issues are ignored in calculations and analytics.
+
+## Add, edit, or remove estimates
+
+To add an estimate:
+- Open an issue  
+- Manually enter a value in the estimate field  
+
+Keyboard shortcuts are not supported for managing estimates.
+
+## Filter for estimates
+
+Filtering by estimates is not available.
+
+You can only sort issues based on creation date or priority.
+
+## Analytics
+
+Estimates are not used in analytics or reporting.
+
+Cycle and project progress are calculated based only on issue count.
+
+There is no mapping between estimate types and effort.
+
+Graphs and reports do not reflect estimate values.
+
+> **Note**
+> Large estimates are acceptable and do not require breaking down issues. It is recommended to keep issues grouped even if they are complex.

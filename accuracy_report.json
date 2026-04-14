@@ -1,0 +1,960 @@
+{
+  "generated_at": "2026-04-14T16:47:16.630Z",
+  "files": {
+    "actual": "C:\\Users\\Admin\\Desktop\\Help Center\\Pipeline\\metadata.json",
+    "predicted": "C:\\Users\\Admin\\Desktop\\Help Center\\Pipeline\\output.json"
+  },
+  "summary": {
+    "total_actual": 100,
+    "total_predicted": 100,
+    "correct": 44,
+    "wrong": 54,
+    "missing": 2,
+    "extra_predictions": 2,
+    "accuracy_percent": 44
+  },
+  "per_class_metrics": {
+    "correct": {
+      "precision": 1,
+      "recall": 0.35,
+      "f1_score": 0.5185,
+      "tp": 7,
+      "fp": 0,
+      "fn": 13
+    },
+    "needs_update": {
+      "precision": 0.3529,
+      "recall": 0.24,
+      "f1_score": 0.2857,
+      "tp": 6,
+      "fp": 11,
+      "fn": 19
+    },
+    "duplicate": {
+      "precision": 0.1364,
+      "recall": 0.3,
+      "f1_score": 0.1875,
+      "tp": 3,
+      "fp": 19,
+      "fn": 7
+    },
+    "vague": {
+      "precision": 0.5,
+      "recall": 0.9333,
+      "f1_score": 0.6512,
+      "tp": 14,
+      "fp": 14,
+      "fn": 1
+    },
+    "missing_info": {
+      "precision": 0.5833,
+      "recall": 0.4667,
+      "f1_score": 0.5185,
+      "tp": 14,
+      "fp": 10,
+      "fn": 16
+    }
+  },
+  "ticket_results": [
+    {
+      "ticket_id": "TKT-20260321-1774098741328",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "correct",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098747349",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "correct",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098752575",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098759639",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "Vague",
+      "normalized_actual": "correct",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098765582",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098826424",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "correct",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098832471",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098838456",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "correct",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098843913",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "Vague",
+      "normalized_actual": "correct",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098849547",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098907241",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098913852",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098920511",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "correct",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098927883",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "Vague",
+      "normalized_actual": "correct",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098934336",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "correct",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098982167",
+      "status": "CORRECT",
+      "actual_type": "Correct",
+      "predicted_type": "Correct",
+      "normalized_actual": "correct",
+      "normalized_predicted": "correct",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098986556",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "correct",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098990895",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "correct",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098997307",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "Vague",
+      "normalized_actual": "correct",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099004484",
+      "status": "WRONG",
+      "actual_type": "Correct",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "correct",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099332700",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099337688",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099343830",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099347416",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099353458",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099407784",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099413772",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099420836",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099427999",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099435074",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099535444",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099539108",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099544739",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099550906",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099559691",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099623223",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099629881",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099638165",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099644307",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099651373",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099656903",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099662970",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099668770",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099671995",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099677461",
+      "status": "CORRECT",
+      "actual_type": "Missing Info",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "missing_info",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099842775",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099849765",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099855181",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099860829",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099865191",
+      "status": "WRONG",
+      "actual_type": "Missing Info",
+      "predicted_type": "Vague",
+      "normalized_actual": "missing_info",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101158001",
+      "status": "WRONG",
+      "actual_type": "Vagueness",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "vague",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101164213",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101167412",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101172603",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101177427",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101229926",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101235812",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101238742",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101244063",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101249491",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101317620",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101320966",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101326598",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101331821",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101335714",
+      "status": "CORRECT",
+      "actual_type": "Vagueness",
+      "predicted_type": "Vague",
+      "normalized_actual": "vague",
+      "normalized_predicted": "vague",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102944940",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102950657",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102960593",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102965508",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102972269",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103042004",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103048545",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103056534",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103061244",
+      "status": "CORRECT",
+      "actual_type": "Outdated",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "needs_update",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103065656",
+      "status": "CORRECT",
+      "actual_type": "Outdated",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "needs_update",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103133963",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103138763",
+      "status": "CORRECT",
+      "actual_type": "Outdated",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "needs_update",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103145932",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103150028",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103155252",
+      "status": "CORRECT",
+      "actual_type": "Outdated",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "needs_update",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103228482",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103232350",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103239006",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103245561",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103251604",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "duplicate",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103342554",
+      "status": "CORRECT",
+      "actual_type": "Outdated",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "needs_update",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103346534",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "Vague",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103352982",
+      "status": "CORRECT",
+      "actual_type": "Outdated",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "needs_update",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103359331",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103366504",
+      "status": "WRONG",
+      "actual_type": "Outdated",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "needs_update",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098747350",
+      "status": "WRONG",
+      "actual_type": "Duplicate",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TTKT-20260321-1774098741329",
+      "status": "MISSING",
+      "actual_type": "Duplicate",
+      "predicted_type": null,
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098752576",
+      "status": "WRONG",
+      "actual_type": "Duplicate",
+      "predicted_type": "NeedsUpdate",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "needs_update",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099332701",
+      "status": "CORRECT",
+      "actual_type": "Duplicate",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "duplicate",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099343831",
+      "status": "WRONG",
+      "actual_type": "Duplicate",
+      "predicted_type": "MissingInfo",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "missing_info",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099413773",
+      "status": "CORRECT",
+      "actual_type": "Duplicate",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "duplicate",
+      "match": true
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103048546",
+      "status": "WRONG",
+      "actual_type": "Duplicate",
+      "predicted_type": "Vague",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103133964",
+      "status": "WRONG",
+      "actual_type": "Duplicate",
+      "predicted_type": "Vague",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "vague",
+      "match": false
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103232351",
+      "status": "CORRECT",
+      "actual_type": "Duplicate",
+      "predicted_type": "Duplicate",
+      "normalized_actual": "duplicate",
+      "normalized_predicted": "duplicate",
+      "match": true
+    },
+    {
+      "ticket_id": "KT-20260321-1774103342555",
+      "status": "MISSING",
+      "actual_type": "Duplicate",
+      "predicted_type": null,
+      "match": false
+    }
+  ],
+  "extra_predictions": [
+    "TKT-20260321-1774098741329",
+    "TKT-20260321-1774103342555"
+  ]
+}

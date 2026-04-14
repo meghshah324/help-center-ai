@@ -1,0 +1,108 @@
+# Assign and delegate issues 
+
+## Overview
+
+Issues can be assigned to a single person to indicate ownership and responsibility. Assignment helps teams track work and understand who is responsible for resolving an issue.
+
+Delegation to agents is **not supported** in this version. All work must be handled by assigned teammates.
+
+## Assigning issues
+
+To assign an issue:
+
+- Open the issue and select a teammate from the assignee field
+- Assign directly from board or list views by clicking the assignee avatar
+- Press `A` while viewing or hovering over an issue to open the assignment menu
+
+### Quick assignment shortcuts
+
+- Press `I` to assign an issue to yourself
+- Use the command menu (`⌘K`) and search for "Assign to..."
+- Use multi-select (`X`) in list or board views for bulk assignment
+
+To remove an assignee, select **"No assignee"**.
+
+---
+
+## Assignment permissions
+
+- Public team issues can be assigned to any workspace member
+- Private team issues can only be assigned to team members
+- Suspended users cannot be assigned issues
+
+---
+
+## Managing assigned issues
+
+### My Issues view
+
+All issues assigned to you appear in the **My Issues** view. This includes all active work you are responsible for.
+
+### Custom views
+
+You can create filtered views using the **Assignee** field to track specific work.
+
+---
+
+### History
+
+Assignment changes are recorded in the issue’s activity feed, showing who made updates and when.
+
+---
+
+### Inbox
+
+You are automatically subscribed to issues assigned to you. Updates are delivered to your Inbox, where you can filter notifications by assignment.
+
+---
+
+### Search
+
+Search supports filtering by assignee to quickly locate relevant issues.
+
+---
+
+### Insights
+
+Insights provide visibility into how issues are distributed across teammates. Reporting is limited to assignee-based tracking.
+
+---
+
+## Automation
+
+Basic automation is supported:
+
+- Option to automatically assign issues to yourself when creating them
+- Git-based automation can assign issues when linked to branches and move them to a started status
+
+Default auto-assignment to specific teammates is **not supported**.
+
+Templates can be used to pre-fill assignee fields.
+
+---
+
+## Open issues in coding tools
+
+Issues can be opened in supported coding tools with relevant context. Configuration is available in preferences.
+
+Custom scripts may be used for additional tooling integrations.
+
+---
+
+## Share issues from private teams
+
+Sharing individual issues from private teams is **not supported** in this version. Access is limited to team members only.
+
+---
+
+## FAQ
+
+### Open issues in terminal on macOS
+
+You can configure your preferred terminal application using system settings or CLI tools like `duti`.
+
+Common methods include:
+
+- Changing default app via Finder
+- Using CLI tools to map `.command` files
+- Updating system defaults

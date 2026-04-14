@@ -1,0 +1,606 @@
+{
+  "generated_at": "21 March 2026",
+  "total_tickets": 100,
+  "tickets_meta": [
+    {
+      "ticket_id": "TKT-20260321-1774098741328",
+      "ticket_type": "Correct",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098747349",
+      "ticket_type": "Correct",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098752575",
+      "ticket_type": "Correct",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098759639",
+      "ticket_type": "Correct",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098765582",
+      "ticket_type": "Correct",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098826424",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Documents"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098832471",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Documents"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098838456",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Documents"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098843913",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Documents"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098849547",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Documents"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098907241",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Editor"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098913852",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Editor"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098920511",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Editor"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098927883",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Editor"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098934336",
+      "ticket_type": "Correct",
+      "category": "Issue",
+      "sub_category": "Editor"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098982167",
+      "ticket_type": "Correct",
+      "category": "Teams",
+      "sub_category": "Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098986556",
+      "ticket_type": "Correct",
+      "category": "Teams",
+      "sub_category": "Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098990895",
+      "ticket_type": "Correct",
+      "category": "Teams",
+      "sub_category": "Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098997307",
+      "ticket_type": "Correct",
+      "category": "Teams",
+      "sub_category": "Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099004484",
+      "ticket_type": "Correct",
+      "category": "Teams",
+      "sub_category": "Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099332700",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099337688",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099343830",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099347416",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099353458",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099407784",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Edit Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099413772",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Edit Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099420836",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Edit Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099427999",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Edit Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099435074",
+      "ticket_type": "Missing Info",
+      "category": "Issue",
+      "sub_category": "Edit Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099535444",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "Priority"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099539108",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "Priority"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099544739",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "Priority"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099550906",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "Priority"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099559691",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "Priority"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099623223",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099629881",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099638165",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099644307",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099651373",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099656903",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099662970",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099668770",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099671995",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099677461",
+      "ticket_type": "Missing Info",
+      "category": "Issue Properties",
+      "sub_category": "SLA"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099842775",
+      "ticket_type": "Missing Info",
+      "category": "Teams",
+      "sub_category": "Teams_Manageteams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099849765",
+      "ticket_type": "Missing Info",
+      "category": "Teams",
+      "sub_category": "Teams_Manageteams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099855181",
+      "ticket_type": "Missing Info",
+      "category": "Teams",
+      "sub_category": "Teams_Manageteams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099860829",
+      "ticket_type": "Missing Info",
+      "category": "Teams",
+      "sub_category": "Teams_Manageteams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099865191",
+      "ticket_type": "Missing Info",
+      "category": "Teams",
+      "sub_category": "Teams_Manageteams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101158001",
+      "ticket_type": "Vagueness",
+      "category": "Account",
+      "sub_category": "Preference"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101164213",
+      "ticket_type": "Vagueness",
+      "category": "Account",
+      "sub_category": "Preference"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101167412",
+      "ticket_type": "Vagueness",
+      "category": "Account",
+      "sub_category": "Preference"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101172603",
+      "ticket_type": "Vagueness",
+      "category": "Account",
+      "sub_category": "Preference"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101177427",
+      "ticket_type": "Vagueness",
+      "category": "Account",
+      "sub_category": "Preference"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101229926",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Due dates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101235812",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Due dates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101238742",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Due dates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101244063",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Due dates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101249491",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Due dates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101317620",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Label"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101320966",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Label"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101326598",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Label"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101331821",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Label"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774101335714",
+      "ticket_type": "Vagueness",
+      "category": "Issue Properties",
+      "sub_category": "Label"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102944940",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Notifications"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102950657",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Notifications"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102960593",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Notifications"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102965508",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Notifications"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774102972269",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Notifications"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103042004",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Security and Access"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103048545",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Security and Access"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103056534",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Security and Access"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103061244",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Security and Access"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103065656",
+      "ticket_type": "Outdated",
+      "category": "Account",
+      "sub_category": "Security and Access"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103133963",
+      "ticket_type": "Outdated",
+      "category": "Issue",
+      "sub_category": "Assign and Delegate Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103138763",
+      "ticket_type": "Outdated",
+      "category": "Issue",
+      "sub_category": "Assign and Delegate Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103145932",
+      "ticket_type": "Outdated",
+      "category": "Issue",
+      "sub_category": "Assign and Delegate Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103150028",
+      "ticket_type": "Outdated",
+      "category": "Issue",
+      "sub_category": "Assign and Delegate Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103155252",
+      "ticket_type": "Outdated",
+      "category": "Issue",
+      "sub_category": "Assign and Delegate Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103228482",
+      "ticket_type": "Outdated",
+      "category": "Issue Properties",
+      "sub_category": "Estimates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103232350",
+      "ticket_type": "Outdated",
+      "category": "Issue Properties",
+      "sub_category": "Estimates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103239006",
+      "ticket_type": "Outdated",
+      "category": "Issue Properties",
+      "sub_category": "Estimates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103245561",
+      "ticket_type": "Outdated",
+      "category": "Issue Properties",
+      "sub_category": "Estimates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103251604",
+      "ticket_type": "Outdated",
+      "category": "Issue Properties",
+      "sub_category": "Estimates"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103342554",
+      "ticket_type": "Outdated",
+      "category": "Teams",
+      "sub_category": "private Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103346534",
+      "ticket_type": "Outdated",
+      "category": "Teams",
+      "sub_category": "private Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103352982",
+      "ticket_type": "Outdated",
+      "category": "Teams",
+      "sub_category": "private Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103359331",
+      "ticket_type": "Outdated",
+      "category": "Teams",
+      "sub_category": "private Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103366504",
+      "ticket_type": "Outdated",
+      "category": "Teams",
+      "sub_category": "private Teams"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098747350",
+      "ticket_type": "Duplicate",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TTKT-20260321-1774098741329",
+      "ticket_type": "Duplicate",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774098752576",
+      "ticket_type": "Duplicate",
+      "category": "Account",
+      "sub_category": "Profile"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099332701",
+      "ticket_type": "Duplicate",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099343831",
+      "ticket_type": "Duplicate",
+      "category": "Issue",
+      "sub_category": "Customer Request"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774099413773",
+      "ticket_type": "Duplicate",
+      "category": "Issue",
+      "sub_category": "Edit Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103048546",
+      "ticket_type": "Duplicate",
+      "category": "Account",
+      "sub_category": "Security and Access"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103133964",
+      "ticket_type": "Duplicate",
+      "category": "Issue",
+      "sub_category": "Assign and Delegate Issues"
+    },
+    {
+      "ticket_id": "TKT-20260321-1774103232351",
+      "ticket_type": "Duplicate",
+      "category": "Issue Properties",
+      "sub_category": "Estimates"
+    },
+    {
+      "ticket_id": "KT-20260321-1774103342555",
+      "ticket_type": "Duplicate",
+      "category": "Teams",
+      "sub_category": "private Teams"
+    }
+  ]
+}
